@@ -1895,7 +1895,7 @@ function renderModelLinks(keys) {
 function renderLog(log) {
   const contributors = Object.entries(log.contributions || {}).filter(([, items]) => items?.length).map(([member, items]) => renderContribution(member, items)).join("");
   const nextSteps = (log.nextSteps || []).map(step => typeof step === "string" ? { task: step, owner: "" } : step);
-  const context = (log.weekSummary || log.artifactDate) ? "" : `<span aria-hidden="true">·</span><span>${log.retrospective ? "Weekly summary" : `${log.membersPresent.length} members present`}</span>`;
+  const context = (log.weekSummary || log.artifactDate) ? "" : `<span aria-hidden="true">·</span><span>${log.retrospective ? "Retrospective summary" : `${log.membersPresent.length} members present`}</span>`;
   const sessionDetails = (usesWeekDate(log) || log.artifactDate) ? "" : `<div class="session-detail"><div><span class="field-label">SESSION TYPE</span><p>${escapeHtml(log.type)}</p></div><div><span class="field-label">MEMBERS PRESENT</span><p>${escapeHtml(log.membersPresent.join(", ") || "Not recorded")}</p></div></div>`;
   return `<article class="log-card" id="log-${log.id}" aria-labelledby="log-title-${log.id}">
     <div class="log-card-top"><span class="log-number">LOG #${String(log.id).padStart(2, "0")}</span><time datetime="${escapeHtml(log.date)}">${usesWeekDate(log) ? "Week of " : ""}${escapeHtml(formatDate(log.date))}</time></div>

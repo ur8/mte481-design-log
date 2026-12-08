@@ -10,7 +10,7 @@
   };
   const box = document.querySelector('#models'), get = id => box.querySelector('#'+id);
   const canvas = get('cad'), photo = get('cad-photo'), status = get('cad-status');
-  let gl, program, buffer, count, key, yaw, pitch, zoom, open, serial=0, center, radius, drag;
+  let gl, program, buffer, count, key, yaw, pitch, zoom, open, serial=0, center, radius, half, drag;
   const buttons = [...box.querySelectorAll('[data-revision]')];
   const vs = `#version 300 es
     layout(location=0) in vec3 xyz;
@@ -68,7 +68,10 @@
     const u=n=>gl.getUniformLocation(program,n);
     const c=Math.cos(yaw),s=Math.sin(yaw),a=Math.cos(pitch),b=Math.sin(pitch);
     gl.uniformMatrix3fv(u('rotate'),false,[-c,-s*b,s*a,s,-c*b,c*a,0,a,b]);
-    const scale=Math.min(w,h*1.76)*zoom/radius;
+    // Fit the rotated bounding box, allowing room for the instruction along the lower edge.
+    const width=Math.abs(c)*half[0]+Math.abs(s)*half[1];
+    const height=Math.abs(s*b)*half[0]+Math.abs(c*b)*half[1]+Math.abs(a)*half[2];
+    const scale=Math.min(w/width,(h-46*dpr)/height,h*1.84/radius)*zoom;
     gl.uniform3fv(u('center'),center);
     gl.uniform3f(u('scale'),scale/w,scale/h,-.6/radius);
     gl.uniform1i(u('opened'),open);
@@ -109,7 +112,8 @@
         lo[j]=Math.min(lo[j],pos[i+j]);hi[j]=Math.max(hi[j],pos[i+j]);
       }
       center=lo.map((v,j)=>(hi[j]+v)/200);
-      radius=Math.hypot(...lo.map((v,j)=>(hi[j]-v)/200));
+      half=lo.map((v,j)=>(hi[j]-v)/200);
+      radius=Math.hypot(...half);
       gl.bufferData(gl.ARRAY_BUFFER,bytes,gl.STATIC_DRAW);
       count=bytes.byteLength/10;
       canvas.hidden=false;canvas.setAttribute('aria-label',title+'. Drag or use arrow keys to rotate.');

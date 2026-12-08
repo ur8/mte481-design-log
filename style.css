@@ -15,7 +15,7 @@ img{max-width:100%;display:block}
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
 .header-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:30px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;min-width:0}
-.brand-mark{display:grid;place-items:center;width:47px;height:43px;flex:none;background:var(--navy);color:#fff;border-radius:6px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:-1.5px}
+.brand-mark{display:flex;align-items:center;justify-content:center;gap:2px;line-height:1;width:47px;height:43px;flex:none;background:var(--navy);color:#fff;border-radius:6px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:0}
 .brand-mark span{color:#d6a45b}
 .brand-copy{display:flex;flex-direction:column;line-height:1.15;gap:5px;white-space:nowrap}
 .brand-copy strong{font-size:14px;font-weight:700;letter-spacing:-.02em}

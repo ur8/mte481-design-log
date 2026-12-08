@@ -1,0 +1,10 @@
+Stage,Method,Evidence,Target,Status
+Pi bench,Capture the same scripted speech with laptop inputs and the Pi receiver,"Caption delay, dropped frames and backlog",Compare with MacBook baseline,Planned
+Wearable bring-up,"Connect the frame camera and mic, then record a filmed clap","A/V offset and drift, usable audio, final clip integrity",Successful playback with the intended audio and video,Planned
+Acoustic path,Inspect inlet and gasket against board port and compare bare and enclosed recordings,Projected overlap after assembly and recorded intelligibility,CAD residual offset ≤0.25 mm for full overlap. Verify assembled fit.,Planned
+Record control,"Press, release and repeat with the cover installed. Exercise stop and a capture fault.","Electrical switch closure and release, user-controlled capture and LED state",LED on during capture and off when idle or faulted,Planned
+Wearability and optics,Weigh the assembled glasses with the tether supported and test through-eye display,On-face mass and full image visibility,≤100 g and full image visible at intended eye position,Planned
+Runtime and temperature,Log supply and hottest skin-contact point during a representative capture run,Recording runtime and peak skin-contact temperature,≥60 min per charge and ≤40 °C,Planned
+Retrieval and response,Test the two-hour archive with 50 answerable and 20 absent-evidence questions,"Correct source in top three, supported answers, abstention and p95 response time",≥80% top-three retrieval and ≤10 s p95. Link supported answers to clips.,Planned
+Retention,Expire a test recording and check stored copies and derived records,"Removal of media, transcripts, captions and index entries",Seven-day maximum retention,Planned
+Cost,Compare the parts list and written quotes against course funding scope,Itemized purchased-parts total,Embedded FDP target ≤ CAD 750,Planned

@@ -9,7 +9,7 @@ This Desktop folder is connected to the repository. After editing, review the si
 
 When publishing changes to `script.js` or `style.css`, update the `?v=...` value for that file in `index.html` as part of the same commit. This makes returning visitors load the new file instead of a cached copy. The public site URL stays the same.
 
-**Current record:** the September 18–24 entries reflect the team's reported concept discussions, faculty feedback and provisional AR-glasses selection. The weekly group-meeting summaries that follow are retrospective, dated by the start of the week. They record team-level progress and leave unconfirmed attendance and contributions blank.
+**Current record:** the log covers concept selection, the PDP, R01–R03 design iterations, the FDP and first-article planning. The files in `assets/fdp/` include the submitted deck, CAD archives, schematics, renders, BOMs and verification evidence.
 
 ## Files
 
@@ -95,6 +95,8 @@ Minimal shape (replace every example value):
 ```
 
 For a retrospective team summary where the week is known but the exact date and participants were not recorded, use the Monday of that week, set `retrospective: true`, and omit unconfirmed attendance and attribution (`membersPresent: []`, `contributions: {}`). The site labels these entries as retrospective and displays the date as a week start.
+
+For a weekly artifact or design record, use the Monday of the project week and set `weekSummary: true`. These entries show the supporting images above their download links. Use `resources` for source files and `evidence` for images with alt text and captions.
 
 Logs are sorted newest first automatically. Week groups, entry count, most recent entry, latest decision, team contribution counts, and the “latest 2 weeks” filter update from the data. “Latest 2 weeks” is relative to the newest logged date, so archived terms remain useful.
 

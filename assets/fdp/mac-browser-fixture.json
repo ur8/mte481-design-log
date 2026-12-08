@@ -1,0 +1,10 @@
+{
+  "host": "MacBook",
+  "input_kind": "simulated audio and camera fixture",
+  "input": "Chrome simulated video and upstream Vosk speech WAV; physical devices stayed idle",
+  "audio_s": 8.656,
+  "frames": 27,
+  "final_segments": 3,
+  "audio_ack_p95_ms": 79,
+  "inference_rtf": 0.133
+}

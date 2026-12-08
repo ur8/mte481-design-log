@@ -1,0 +1,17 @@
+{
+  "host": "MacBook",
+  "input_kind": "simulated audio and camera fixture",
+  "audio_s": 8.308,
+  "frames": 21,
+  "final_segments": 3,
+  "audio_ack_p95_ms": 53.98,
+  "inference_rtf": 0.149,
+  "checks": [
+    "received all audio samples",
+    "decoded, stamped and returned all JPEG frames",
+    "finalized last utterance",
+    "same-origin enforcement",
+    "single-session lock",
+    "invalid sequence rejection and recovery"
+  ]
+}

@@ -1,0 +1,39 @@
+Group,Item,Quantity,Manufacturer / part or build specification,Where used,Source or purchase gate
+Optics,Right-eye waveguide and HDMI kit,1,ScreenModule OW-ECX336C right eye + HDMI variant 51208897691734,Right frame and right arm,https://screenmodule.com/products/0-23-inch-micro-oled-waveguide-kit-ar-glasses?variant=51208897691734
+Optics,Left plano clear blank,1,Clear optical-grade polycarbonate to M02 nominal 1.41 mm,Left frame,Trace and cut after fit of left retainer
+Optics,Perimeter cushion,1,M05 die-cut compliant sheet,Right optic,Check gasket set and optic mounting keep-out on sample
+Camera,Autofocus camera and USB bridge kit,1,Leopard LI-USB20-OV5640-PAR-AF,Left endpiece and temple,https://www.digikey.ca/en/products/detail/leopard-imaging-inc/LI-USB20-OV5640-PAR-AF/21324280
+Camera,Original head-to-bridge flex,1,Included with Leopard kit,Left fixed temple joint,Do not substitute cable pinout or extend
+Microphone,MEMS mic,1,PUI DMM-4026-B-I2S-R,Mic PCB,https://www.digikey.ca/en/products/detail/pui-audio-inc/DMM-4026-B-I2S-R/11587483
+Microphone,Evaluation module,1,PUI DMM-4026-B-I2S-EB-R,Bench only,https://www.digikey.ca/en/products/detail/pui-audio-inc/DMM-4026-B-I2S-EB-R/12315316
+Electronics,Bare boards,1 set,Mic_ENDPIECE 1.0 mm + Temple_Controls 1.0 mm + Pi_Interface 1.6 mm two-layer FR-4,Left rim and temple and Pi,Each native board and Fabrication folder
+Controls,Momentary switches,2,C&K KMR211NG LFS,Left temple PCB,https://www.digikey.ca/en/products/detail/c-k/KMR211NG-LFS/2176482
+Controls,Red side-view LED,1,Lite-On LTST-S110KRKT,Left temple PCB,https://www.digikey.ca/en/products/detail/lite-on-inc/LTST-S110KRKT/2764964
+Electronics,Board connectors and passives,1 kit,Exact MPNs in each PCB BOM,All three boards,Each project's BOM.csv
+Harness,Controls cable,1,Molex 0151330405 450 mm four conductors reversed numbering,Temple J1 to Pi J2,https://www.molex.com/en-us/products/part-detail/151330405
+Harness,Microphone wire,1 set,Five 28 to 32 AWG flexible insulated leads with short heatshrink at nominal 0.45 m or shorter,Mic J1 to Pi J3,Use short bench leads first and confirm signal with full bundle
+Harness,Camera USB tether,1,USB 2.0 data cable with low-profile camera-bridge mating plug and Pi host plug,Left bridge to Pi,Confirm exact mating connector and envelope
+Harness,HDMI tether,1,Short flexible micro-HDMI mating cable with low-profile right-angle driver plug,Pi display output to right driver,Confirm both connector orientations and input modes with optical sample
+Harness,Power feed for optics,1,Vendor-approved cable and strain relief,Right display bridge,Confirm required voltage and current and feed topology with exact kit
+Harness,Tether restraint,1 set,Soft sleeve and clip plus controlled service loops,Frame to off-head case,Confirm pull direction and no ear load
+Off-head,Computer,1,Raspberry Pi 5 4 GB baseline,Off-head enclosure,https://www.raspberrypi.com/products/raspberry-pi-5/
+Off-head,Cooler,1,Raspberry Pi Active Cooler,Off-head enclosure,https://www.raspberrypi.com/products/active-cooler/
+Off-head,Bench power,1,Raspberry Pi 27 W USB-C supply,Pi USB-C,https://www.raspberrypi.com/products/27w-power-supply/
+Off-head,Boot media,1,32 GB minimum high-endurance microSD for Pi OS and transient buffers,Pi,History and index held on laptop
+Off-head,GPIO extension if needed,1,Short keyed 40-position 2.54 mm interconnect preserving pin mapping,Case,Verify cooler and case fit with actual connector stack
+Network,Host link,1,Short Cat5e or better and USB Ethernet host adapter if required,Pi to Zephyrus laptop,Confirm laptop ports
+Power,Portable Pi supply candidate,1,5 V Pi-compatible supply with measured current capability and energy reserve,Demo option,Select after load and runtime measurements
+Mechanics,Eyewire and temple shells,1 set,M01 M12 M14 solid PA12 fit articles,Frame,STEP and STL
+Mechanics,Service covers and optic/camera/mic retainers,1 set,M03 M04 M06 M08 M09 M11 M13 M15 PA12,Frame,STEP and STL
+Mechanics,Actuator caps and guard,1 set,M161 M162 M17 PA12,Temple,Size shim after measuring actual housing and switch
+Mechanics,Nose pads and tether boots,1 set,M071 M072 M18L M18R TPU or silicone,Frame,CAD dimensions nominal
+Mechanics,Indicator light pipe,1,M19 polished clear red PMMA or optical resin,Left temple,Verify transmission and visibility at current limit
+Mechanics,Microphone port gasket,1,M10 silicone 2.55 OD × 1.25 ID × 0.9 mm nominal,Left lower cartridge,Measure compression without masking inlet
+Mechanics,Mic and mounting shims,1 kit,0.05 to 0.20 mm sheet plus compliant fixture pads,Electronics pockets,Choose measured thickness and compression
+Hardware,Frame roots and service screws,8,M2 × 6 nominal pan head machine or appropriate polymer thread-formers,Two root and two cover screws per side,Match head pockets and measured pilot engagement
+Hardware,Retainers and mic fasteners,11,M1.6 to M1.8 small screws with low heads sized to individual pilot/clearance stack,3 left lens + 2 right optic retainer + 2 engine carrier + 2 camera carrier + 2 mic cartridge,Verify threaded engagement and preserve clearance to optic and sensor
+Hardware,Pi fastening hardware,4,M2.5 screws or stand-off fasteners matching Pi 58 × 49 mm mount centres,Pi base,Select length after stack measurement
+Hardware,Base-to-lid fastening,4,M2 × 6 nominal fasteners sized to pilot,Pi case,Verify thread engagement and lid seating
+Hardware,Insulation and retainers,1 set,Kapton and non-shedding removable insulation with keyed support for bridge PCBs,Arms and enclosure,Keep tape outside optics and mic port
+Mechanics,Pi enclosure case and clip,1 set,P01 P02 and optional P05 polymer,Off-head,Fit actual cooler and plug bodies before finalizing
+Host,Windows laptop,1,Existing ROG Zephyrus G16 GU605MV Core Ultra 9 RTX 4060 16 GB RAM,Local processing,Existing team equipment

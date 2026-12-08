@@ -1,0 +1,146 @@
+[
+  {
+    "store_s": 0.05,
+    "rate": 24.8,
+    "outage_s": 0,
+    "pi_pending": 1,
+    "laptop_pending": 0,
+    "total_pending": 1,
+    "drain_s": 0.8766666666666667
+  },
+  {
+    "store_s": 0.05,
+    "rate": 24.8,
+    "outage_s": 300,
+    "pi_pending": 1,
+    "laptop_pending": 0,
+    "total_pending": 1,
+    "drain_s": 0.8766666666666667
+  },
+  {
+    "store_s": 0.05,
+    "rate": 76,
+    "outage_s": 0,
+    "pi_pending": 1,
+    "laptop_pending": 758,
+    "total_pending": 759,
+    "drain_s": 1922.05
+  },
+  {
+    "store_s": 0.05,
+    "rate": 76,
+    "outage_s": 300,
+    "pi_pending": 1,
+    "laptop_pending": 876,
+    "total_pending": 877,
+    "drain_s": 2220.05
+  },
+  {
+    "store_s": 0.2,
+    "rate": 24.8,
+    "outage_s": 0,
+    "pi_pending": 1,
+    "laptop_pending": 0,
+    "total_pending": 1,
+    "drain_s": 1.0266666666666666
+  },
+  {
+    "store_s": 0.2,
+    "rate": 24.8,
+    "outage_s": 300,
+    "pi_pending": 1,
+    "laptop_pending": 0,
+    "total_pending": 1,
+    "drain_s": 1.0266666666666666
+  },
+  {
+    "store_s": 0.2,
+    "rate": 76,
+    "outage_s": 0,
+    "pi_pending": 1,
+    "laptop_pending": 758,
+    "total_pending": 759,
+    "drain_s": 1922.2
+  },
+  {
+    "store_s": 0.2,
+    "rate": 76,
+    "outage_s": 300,
+    "pi_pending": 1,
+    "laptop_pending": 876,
+    "total_pending": 877,
+    "drain_s": 2220.2
+  },
+  {
+    "store_s": 1,
+    "rate": 24.8,
+    "outage_s": 0,
+    "pi_pending": 1,
+    "laptop_pending": 0,
+    "total_pending": 1,
+    "drain_s": 1.8266666666666667
+  },
+  {
+    "store_s": 1,
+    "rate": 24.8,
+    "outage_s": 300,
+    "pi_pending": 1,
+    "laptop_pending": 0,
+    "total_pending": 1,
+    "drain_s": 1.8266666666666667
+  },
+  {
+    "store_s": 1,
+    "rate": 76,
+    "outage_s": 0,
+    "pi_pending": 1,
+    "laptop_pending": 759,
+    "total_pending": 760,
+    "drain_s": 1923.0
+  },
+  {
+    "store_s": 1,
+    "rate": 76,
+    "outage_s": 300,
+    "pi_pending": 1,
+    "laptop_pending": 876,
+    "total_pending": 877,
+    "drain_s": 2221.0
+  },
+  {
+    "store_s": 2.1,
+    "rate": 24.8,
+    "outage_s": 0,
+    "pi_pending": 173,
+    "laptop_pending": 0,
+    "total_pending": 173,
+    "drain_s": 362.82666666666665
+  },
+  {
+    "store_s": 2.1,
+    "rate": 24.8,
+    "outage_s": 300,
+    "pi_pending": 315,
+    "laptop_pending": 0,
+    "total_pending": 315,
+    "drain_s": 660.8266666666667
+  },
+  {
+    "store_s": 2.1,
+    "rate": 76,
+    "outage_s": 0,
+    "pi_pending": 173,
+    "laptop_pending": 587,
+    "total_pending": 760,
+    "drain_s": 1924.1
+  },
+  {
+    "store_s": 2.1,
+    "rate": 76,
+    "outage_s": 300,
+    "pi_pending": 315,
+    "laptop_pending": 563,
+    "total_pending": 878,
+    "drain_s": 2222.1
+  }
+]

@@ -5,16 +5,26 @@ A static, single-page engineering record for the University of Waterloo MTE 481 
 **Live site:** https://ur8.github.io/mte481-design-log/  
 **GitHub repository:** https://github.com/ur8/mte481-design-log
 
-This Desktop folder is connected to the repository. After editing, review the site locally, then commit and push your changes from VS Code's Source Control panel. GitHub Pages republishes the `main` branch automatically.
+After editing, review the site locally, then commit and push your changes from VS Code's Source Control panel. GitHub Pages republishes the `main` branch automatically.
 
-When publishing changes to `script.js` or `style.css`, update the `?v=...` value for that file in `index.html` as part of the same commit. This makes returning visitors load the new file instead of a cached copy. The public site URL stays the same.
+When publishing changes to `script.js`, `viewer.js` or `style.css`, update the `?v=...` value for that file in `index.html` as part of the same commit. This makes returning visitors load the new file instead of a cached copy. The public site URL stays the same.
 
 **Current record:** the log covers concept selection, the PDP, R01–R03 design iterations, the FDP and first-article planning. The files in `assets/fdp/` include the submitted deck, CAD archives, schematics, renders, BOMs and verification evidence.
+
+## Source records and CAD previews
+
+The Models section displays the R01, R01a, R02 and R03 frame assemblies and the portable enclosure. Use the linked STEP files for dimensions. The browser shows simplified geometry in hundredths of a millimetre. CAD reference points are hidden. In the preview, removing parts only changes visibility.
+
+Serve the folder over HTTP to test 3D locally. Opening index.html from disk falls back to a static model view. The viewer reads gzip-compressed triangle lists from assets/engineering. Each vertex contains three little-endian signed 16-bit coordinates, three colour bytes and a group byte (0 solid, 1 optic, 2 removable). R03 comes from the native design mesh and the other four come from the STEP exports.
+
+For a dated file or test, use its actual date and `artifactDate: true`. Keep weekly summaries for work known only to the week. Do not infer attendance from file dates. Use `dataTable` for comparisons, `models` for revision keys, `resources` for original downloads and `evidence` for standalone views. Keep presentation decks in Documents. For new experiments include inputs, run conditions, limitations and a clear next check.
 
 ## Files
 
 ```text
 index.html                 Page structure and navigation
+viewer.js                  CAD controls and WebGL preview
+assets/engineering/        CAD meshes, board exports, experiments and result files
 style.css                  Layout, typography, responsive styles
 script.js                  Project/team data, logs, milestones, documents, rendering
 assets/favicon.svg         Site icon

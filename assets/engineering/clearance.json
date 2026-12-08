@@ -1,0 +1,259 @@
+{
+  "M161": {
+    "M13": {
+      "interference_mm3": 0.03342175,
+      "clearance_mm": 0.0
+    },
+    "M13T": {
+      "interference_mm3": 0.03342175,
+      "clearance_mm": 0.0
+    },
+    "M13B": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.0680924
+    },
+    "M13C": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.25
+    },
+    "M12": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.09
+    },
+    "M17": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 9.6046864
+    },
+    "E02": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 1.59
+    },
+    "offset_0.05": {
+      "M13B": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.0200163
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.2
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.09
+      }
+    },
+    "offset_0.10": {
+      "M13B": {
+        "interference_mm3": 0.00256224,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.15
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.09
+      }
+    },
+    "offset_0.15": {
+      "M13B": {
+        "interference_mm3": 0.01779104,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.1
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.07
+      }
+    },
+    "offset_0.20": {
+      "M13B": {
+        "interference_mm3": 0.04500816,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.05
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.02
+      }
+    },
+    "offset_0.25": {
+      "M13B": {
+        "interference_mm3": 0.08278893,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.0
+      },
+      "M12": {
+        "interference_mm3": 0.10239243,
+        "clearance_mm": 0.0
+      }
+    },
+    "offset_0.30": {
+      "M13B": {
+        "interference_mm3": 0.13007377,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.10456356,
+        "clearance_mm": 0.0
+      },
+      "M12": {
+        "interference_mm3": 0.40981678,
+        "clearance_mm": 0.0
+      }
+    }
+  },
+  "M162": {
+    "M13": {
+      "interference_mm3": 0.03342175,
+      "clearance_mm": 0.0
+    },
+    "M13T": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.0680924
+    },
+    "M13B": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.0680924
+    },
+    "M13C": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.25
+    },
+    "M12": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.09
+    },
+    "M17": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 0.285
+    },
+    "E02": {
+      "interference_mm3": 0.0,
+      "clearance_mm": 1.59
+    },
+    "offset_0.05": {
+      "M13B": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.0200163
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.2
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.09
+      },
+      "M17": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.235
+      }
+    },
+    "offset_0.10": {
+      "M13B": {
+        "interference_mm3": 0.00256224,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.15
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.09
+      },
+      "M17": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.185
+      }
+    },
+    "offset_0.15": {
+      "M13B": {
+        "interference_mm3": 0.01779104,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.1
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.07
+      },
+      "M17": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.135
+      }
+    },
+    "offset_0.20": {
+      "M13B": {
+        "interference_mm3": 0.04500816,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.05
+      },
+      "M12": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.02
+      },
+      "M17": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.085
+      }
+    },
+    "offset_0.25": {
+      "M13B": {
+        "interference_mm3": 0.08278893,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.0
+      },
+      "M12": {
+        "interference_mm3": 0.16546426,
+        "clearance_mm": 0.0
+      },
+      "M17": {
+        "interference_mm3": 0.0,
+        "clearance_mm": 0.035
+      }
+    },
+    "offset_0.30": {
+      "M13B": {
+        "interference_mm3": 0.13007377,
+        "clearance_mm": 0.0
+      },
+      "M13C": {
+        "interference_mm3": 0.10456356,
+        "clearance_mm": 0.0
+      },
+      "M12": {
+        "interference_mm3": 0.64719276,
+        "clearance_mm": 0.0
+      },
+      "M17": {
+        "interference_mm3": 0.02333144,
+        "clearance_mm": 0.0
+      }
+    }
+  },
+  "M13C": {
+    "removed_mm3": 1.8817823975787178,
+    "valid": true,
+    "solids": 1
+  }
+}

@@ -7,8 +7,9 @@
   <meta name="description" content="MTE 481 engineering capstone design log: project status, weekly progress, individual contributions, decisions, milestones, and artifacts.">
   <title>Design Log | MTE 481 Capstone</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="style.css?v=2026-12-07-fdp">
-  <script src="script.js?v=2026-12-07-fdp" defer></script>
+  <link rel="stylesheet" href="style.css?v=2026-12-08-cad">
+  <script src="script.js?v=2026-12-08-cad" defer></script>
+  <script src="viewer.js?v=2026-12-08-cad" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -23,6 +24,7 @@
       </button>
       <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
         <a href="#overview">Overview</a>
+        <a href="#models">Models</a>
         <a href="#design-log">Design Log</a>
         <a href="#team">Team</a>
         <a href="#decisions">Decisions</a>
@@ -54,6 +56,25 @@
           </dl>
         </div>
       </div>
+      <section id="models" aria-labelledby="models-title">
+        <div class="model-header"><h2 id="models-title">Explore the CAD</h2>
+          <div class="model-picks" role="group" aria-label="Assembly revision">
+            <button data-revision="R01">R01</button><button data-revision="R01a">R01a</button><button data-revision="R02">R02</button><button data-revision="R03" aria-pressed="true">R03</button><button data-revision="case">Enclosure</button>
+          </div>
+        </div>
+        <div class="cad-inspector">
+          <div class="cad-stage"><canvas id="cad" tabindex="0" hidden></canvas><img id="cad-photo" src="assets/fdp/r03-frame.webp" alt="R03 glasses"><span id="cad-status" role="status"></span></div>
+          <div class="cad-copy">
+            <div class="section-kicker" id="cad-date">29 Nov 2026</div>
+            <h3 id="cad-title">R03 · Waveguide frame</h3><p id="cad-desc"></p>
+            <fieldset id="cad-tools" disabled aria-label="Model controls">
+              <button id="cad-open" aria-pressed="false">Remove covers</button><button id="cad-out" aria-label="Zoom out">−</button><button id="cad-in" aria-label="Zoom in">+</button><button id="cad-reset">Reset</button>
+            </fieldset>
+            <a id="cad-file" href="assets/fdp/r03-design-package.zip" download>Download R03 package ↓</a>
+            <a id="cad-log" href="#log-16" data-log-link="16">Read log #16 ↗</a>
+          </div>
+        </div>
+      </section>
       <div class="sample-notice" role="note"><span class="notice-symbol" aria-hidden="true">i</span><p id="record-notice"></p></div>
       <div class="overview-strip" aria-label="Project snapshot">
         <div class="snapshot-item"><span class="snapshot-icon" aria-hidden="true">01</span><div><span class="snapshot-label">DOCUMENTED ENTRIES</span><strong id="entry-count">—</strong></div></div>
@@ -81,7 +102,7 @@
           <div id="editor-output" class="editor-output" hidden><div class="editor-output-head"><div><span class="section-kicker">READY TO PUBLISH</span><h4>Review your entry</h4><p>This preview is local. Instructors will see it only after you commit the generated entry to GitHub.</p></div></div><div id="editor-preview"></div><label for="generated-entry">Generated JavaScript entry</label><textarea id="generated-entry" rows="12" readonly></textarea><div class="editor-actions"><button class="button-secondary" id="copy-entry" type="button">Copy entry</button><a class="editor-primary" href="https://github.com/ur8/mte481-design-log/edit/main/script.js" target="_blank" rel="noopener">Open script.js on GitHub ↗</a></div><p class="editor-publish-note">Paste the entry directly after <code>const designLogs = [</code>, commit the change, then reload this page. Each editor preview uses the next available log number; check it again if another teammate published first.</p></div>
         </section>
         <div class="log-layout">
-          <aside class="log-sidebar" aria-label="Log navigation"><div class="sidebar-inner"><span class="sidebar-title">JUMP TO WEEK</span><nav id="week-nav" aria-label="Weeks"></nav><div class="sidebar-note"><span class="sidebar-note-icon" aria-hidden="true">↗</span><p>Each entry shows who did what, what changed, and the next action.</p></div></div></aside>
+          <aside class="log-sidebar" aria-label="Log navigation"><div class="sidebar-inner"><span class="sidebar-title">JUMP TO WEEK</span><nav id="week-nav" aria-label="Weeks"></nav><div class="sidebar-note"><span class="sidebar-note-icon" aria-hidden="true">↗</span><p>Select a week to see the decisions, source files and next tests.</p></div></div></aside>
           <div class="log-main">
             <div class="filter-panel" aria-label="Filter design log">
               <div class="filter-topline"><label for="log-search">Find work in the record</label><span id="filter-result-count" aria-live="polite"></span></div>
@@ -96,17 +117,17 @@
       </div>
     </section>
 
-    <section class="section container" id="team" aria-labelledby="team-title"><div class="section-heading"><div><span class="section-kicker">02 / ACCOUNTABILITY</span><h2 id="team-title">Team & experience</h2><p>Reported technical backgrounds and a direct route to each member’s documented participation. Project responsibilities are still being defined.</p></div></div><div class="team-grid" id="team-grid"></div></section>
+    <section class="section container" id="team" aria-labelledby="team-title"><div class="section-heading"><div><span class="section-kicker">02 / ACCOUNTABILITY</span><h2 id="team-title">Team & experience</h2><p>Reported technical backgrounds and a direct route to each member’s documented participation. The filters show entries with individually recorded contributions.</p></div></div><div class="team-grid" id="team-grid"></div></section>
 
     <section class="section section-tinted" id="decisions" aria-labelledby="decisions-title"><div class="container"><div class="section-heading"><div><span class="section-kicker">03 / DESIGN RATIONALE</span><h2 id="decisions-title">Engineering decisions</h2><p>A compact index of choices, alternatives, and the related detailed record.</p></div></div><div class="decision-table-wrap"><table class="decision-table"><thead><tr><th scope="col">Date</th><th scope="col">Decision</th><th scope="col">Alternatives</th><th scope="col">Rationale</th><th scope="col">Related log</th></tr></thead><tbody id="decision-rows"></tbody></table></div></div></section>
 
     <section class="section container" id="milestones" aria-labelledby="milestones-title"><div class="section-heading"><div><span class="section-kicker">04 / DELIVERY PATH</span><h2 id="milestones-title">Milestones</h2><p>From idea generation and faculty feedback to a reviewed scope, prototype, and validation plan.</p></div></div><ol class="milestone-list" id="milestone-list"></ol></section>
 
-    <section class="section section-tinted documents-section" id="documents" aria-labelledby="documents-title"><div class="container"><div class="section-heading"><div><span class="section-kicker">05 / SOURCE MATERIAL</span><h2 id="documents-title">Documents & artifacts</h2><p>Presentation decks, draft and detailed CAD, schematics, bills of materials and verification records.</p></div></div><div class="document-grid" id="document-grid"></div></div></section>
+    <section class="section section-tinted documents-section" id="documents" aria-labelledby="documents-title"><div class="container"><div class="section-heading"><div><span class="section-kicker">05 / SOURCE MATERIAL</span><h2 id="documents-title">Documents & artifacts</h2><p>Download the CAD, schematics, test data and parts lists. Both presentation decks are archived here.</p></div></div><div class="document-grid" id="document-grid"></div></div></section>
   </main>
 
   <footer class="site-footer"><div class="container footer-inner"><div><strong>MTE 481 <span class="footer-divider">/</span> DESIGN LOG</strong><p>University of Waterloo · Fall 2026</p></div><a href="#overview">Back to top ↑</a></div></footer>
 
-  <dialog id="image-dialog" class="image-dialog" aria-label="Expanded evidence image"><button class="dialog-close" id="dialog-close" type="button" aria-label="Close image">×</button><img id="dialog-image" alt=""><p id="dialog-caption"></p></dialog>
+  <dialog id="image-dialog" class="image-dialog" aria-label="Expanded evidence image"><button class="dialog-close" id="dialog-close" type="button" aria-label="Close image">×</button><img id="dialog-image" alt=""><p id="dialog-caption"></p><a id="dialog-source" target="_blank" rel="noopener">Open full-size image ↗</a></dialog>
 </body>
 </html>

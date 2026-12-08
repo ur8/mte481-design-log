@@ -1,0 +1,21 @@
+Basis,Category,Amount CAD,Status
+2026-12-04,Pi enclosure computing,199.33,Parts estimate
+2026-12-04,Camera,172.56,Parts estimate
+2026-12-04,Display and cables,849.55,Parts estimate
+2026-12-04,Glasses electronics,55.24,Parts estimate
+2026-12-04,Printed parts and hardware,107.65,Parts estimate before enclosure revision
+2026-12-04,Power,144.53,Parts estimate
+2026-12-04,Laptop link,54.86,Parts estimate
+2026-12-04,Parts subtotal,1583.72,Group 07 report Table 14
+2026-12-04,Shipping,157.38,Estimate
+2026-12-04,HST,226.34,13% on subtotal and shipping
+2026-12-04,Landed total,1967.44,Excludes contingency
+2026-12-04,Course limit,750.00,Constraint
+Savings,Display loan or external funding,994.16,Conditional Table 15 option 1
+Savings,Existing Ethernet adapter,58.66,Conditional option 3
+Savings,Lower memory Pi,50.23,Conditional option 4
+Savings,Existing bench supply and accessories,72.09,Conditional option 5
+Savings,Stock hardware and passives,36.56,Conditional option 6
+Savings,Campus printing,49.79,Conditional option 7
+Scenario,After display support only,973.28,Unconfirmed
+Scenario,After options 1 and 3 through 7,705.95,Unconfirmed and excludes contingency

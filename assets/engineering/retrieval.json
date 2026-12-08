@@ -1,0 +1,1317 @@
+{
+  "summary": {
+    "specific": {
+      "n": 24,
+      "excluded": {
+        "top1": 24,
+        "top3": 24,
+        "question_first": 0,
+        "any_result": 24
+      },
+      "included": {
+        "top1": 4,
+        "top3": 24,
+        "question_first": 20,
+        "any_result": 24
+      }
+    },
+    "reworded": {
+      "n": 24,
+      "excluded": {
+        "top1": 9,
+        "top3": 10,
+        "question_first": 0,
+        "any_result": 10
+      },
+      "included": {
+        "top1": 0,
+        "top3": 10,
+        "question_first": 24,
+        "any_result": 24
+      }
+    },
+    "all_answerable": {
+      "n": 48,
+      "excluded": {
+        "top1": 33,
+        "top3": 34,
+        "question_first": 0,
+        "any_result": 34
+      },
+      "included": {
+        "top1": 4,
+        "top3": 34,
+        "question_first": 44,
+        "any_result": 48
+      }
+    },
+    "absent": {
+      "n": 12,
+      "excluded": {
+        "top1": 0,
+        "top3": 0,
+        "question_first": 0,
+        "any_result": 12
+      },
+      "included": {
+        "top1": 0,
+        "top3": 0,
+        "question_first": 12,
+        "any_result": 12
+      }
+    }
+  },
+  "fixtures": [
+    [
+      "Our robotics lab meets in the north building on Tuesday.",
+      "Which building hosts the robotics lab on Tuesday?",
+      "north"
+    ],
+    [
+      "Our robotics lab meets in the west building on Friday.",
+      "Where do we have the Friday robot practical?",
+      "west"
+    ],
+    [
+      "The controls tutorial starts at nine on Monday.",
+      "When does the Monday controls tutorial start?",
+      "nine"
+    ],
+    [
+      "The controls tutorial starts at noon on Thursday.",
+      "What time is the Thursday feedback class?",
+      "noon"
+    ],
+    [
+      "Maya will visit Calgary by train during winter break.",
+      "Which city will Maya visit during winter break?",
+      "calgary"
+    ],
+    [
+      "Noah will visit Ottawa by bus during winter break.",
+      "Where is Noah going for the holidays?",
+      "ottawa"
+    ],
+    [
+      "The first flight leaves from gate twelve at sunset.",
+      "Which gate is for the first flight?",
+      "twelve"
+    ],
+    [
+      "The second flight leaves from gate four at dawn.",
+      "Where do we board the later plane?",
+      "four"
+    ],
+    [
+      "The blue adapter is in the top drawer beside the printer.",
+      "Where is the blue adapter beside the printer?",
+      "top"
+    ],
+    [
+      "The black adapter is in the bottom drawer beside the printer.",
+      "Where did we put the dark converter?",
+      "bottom"
+    ],
+    [
+      "We left the spare keys inside a green envelope.",
+      "What colour envelope holds the spare keys?",
+      "green"
+    ],
+    [
+      "We left the office keys inside a red envelope.",
+      "Which shade was the packet with our workplace key?",
+      "red"
+    ],
+    [
+      "The design meeting moved to room seven after lunch.",
+      "Which room is the design meeting in after lunch?",
+      "seven"
+    ],
+    [
+      "The budget meeting moved to room ten before lunch.",
+      "Where is the finance discussion before eating?",
+      "ten"
+    ],
+    [
+      "The Tuesday delivery goes to eighteen King Street.",
+      "What is the Tuesday delivery address on King Street?",
+      "eighteen"
+    ],
+    [
+      "The Sunday delivery goes to nine Lake Street.",
+      "Where should the weekend parcel go?",
+      "nine"
+    ],
+    [
+      "Set the meter to volts before the first reading.",
+      "Which setting does the meter need before the first reading?",
+      "volts"
+    ],
+    [
+      "Set the meter to ohms before the second reading.",
+      "What unit do we select on the next measurement?",
+      "ohms"
+    ],
+    [
+      "The camera battery charges on the left shelf.",
+      "Which shelf holds the camera battery while it charges?",
+      "left"
+    ],
+    [
+      "The display battery charges on the right shelf.",
+      "Where do we recharge the screen power pack?",
+      "right"
+    ],
+    [
+      "Leah is bringing the silver tripod for the demo.",
+      "Who is bringing the silver tripod for the demo?",
+      "leah"
+    ],
+    [
+      "Omar is bringing the yellow poster for the demo.",
+      "Who will carry the presentation sign?",
+      "omar"
+    ],
+    [
+      "The morning train to Toronto leaves at eight.",
+      "When does the morning train to Toronto leave?",
+      "eight"
+    ],
+    [
+      "The evening train to Toronto leaves at six.",
+      "What time does the last rail service depart?",
+      "six"
+    ]
+  ],
+  "trials": [
+    {
+      "question": "Which building hosts the robotics lab on Tuesday?",
+      "terms": [
+        "building",
+        "hosts",
+        "lab",
+        "robotics",
+        "tuesday"
+      ],
+      "source": 1,
+      "subset": "specific",
+      "excluded": [
+        1,
+        2,
+        15
+      ],
+      "included": [
+        99,
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Where do we have the Tuesday robot practical?",
+      "terms": [
+        "practical",
+        "robot",
+        "tuesday"
+      ],
+      "source": 1,
+      "subset": "reworded",
+      "excluded": [
+        15,
+        1
+      ],
+      "included": [
+        99,
+        15,
+        1
+      ]
+    },
+    {
+      "question": "Which building hosts the robotics lab on Friday?",
+      "terms": [
+        "building",
+        "friday",
+        "hosts",
+        "lab",
+        "robotics"
+      ],
+      "source": 2,
+      "subset": "specific",
+      "excluded": [
+        2,
+        1
+      ],
+      "included": [
+        99,
+        2,
+        1
+      ]
+    },
+    {
+      "question": "Where do we have the Friday robot practical?",
+      "terms": [
+        "friday",
+        "practical",
+        "robot"
+      ],
+      "source": 2,
+      "subset": "reworded",
+      "excluded": [
+        2
+      ],
+      "included": [
+        99,
+        2
+      ]
+    },
+    {
+      "question": "When does the Monday controls tutorial start?",
+      "terms": [
+        "controls",
+        "monday",
+        "start",
+        "tutorial"
+      ],
+      "source": 3,
+      "subset": "specific",
+      "excluded": [
+        3,
+        4
+      ],
+      "included": [
+        99,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "What time is the Monday feedback class?",
+      "terms": [
+        "class",
+        "feedback",
+        "monday",
+        "time"
+      ],
+      "source": 3,
+      "subset": "reworded",
+      "excluded": [
+        3
+      ],
+      "included": [
+        99,
+        3
+      ]
+    },
+    {
+      "question": "When does the Thursday controls tutorial start?",
+      "terms": [
+        "controls",
+        "start",
+        "thursday",
+        "tutorial"
+      ],
+      "source": 4,
+      "subset": "specific",
+      "excluded": [
+        4,
+        3
+      ],
+      "included": [
+        99,
+        4,
+        3
+      ]
+    },
+    {
+      "question": "What time is the Thursday feedback class?",
+      "terms": [
+        "class",
+        "feedback",
+        "thursday",
+        "time"
+      ],
+      "source": 4,
+      "subset": "reworded",
+      "excluded": [
+        4
+      ],
+      "included": [
+        99,
+        4
+      ]
+    },
+    {
+      "question": "Which city will Maya visit during winter break?",
+      "terms": [
+        "break",
+        "city",
+        "during",
+        "maya",
+        "visit",
+        "winter"
+      ],
+      "source": 5,
+      "subset": "specific",
+      "excluded": [
+        5,
+        6
+      ],
+      "included": [
+        99,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Where is Maya going for the holidays?",
+      "terms": [
+        "going",
+        "holidays",
+        "maya"
+      ],
+      "source": 5,
+      "subset": "reworded",
+      "excluded": [
+        5
+      ],
+      "included": [
+        99,
+        5
+      ]
+    },
+    {
+      "question": "Which city will Noah visit during winter break?",
+      "terms": [
+        "break",
+        "city",
+        "during",
+        "noah",
+        "visit",
+        "winter"
+      ],
+      "source": 6,
+      "subset": "specific",
+      "excluded": [
+        6,
+        5
+      ],
+      "included": [
+        99,
+        6,
+        5
+      ]
+    },
+    {
+      "question": "Where is Noah going for the holidays?",
+      "terms": [
+        "going",
+        "holidays",
+        "noah"
+      ],
+      "source": 6,
+      "subset": "reworded",
+      "excluded": [
+        6
+      ],
+      "included": [
+        99,
+        6
+      ]
+    },
+    {
+      "question": "Which gate is for the first flight?",
+      "terms": [
+        "first",
+        "flight",
+        "gate"
+      ],
+      "source": 7,
+      "subset": "specific",
+      "excluded": [
+        7,
+        8,
+        17
+      ],
+      "included": [
+        99,
+        7,
+        8
+      ]
+    },
+    {
+      "question": "Where do we board the earlier plane?",
+      "terms": [
+        "board",
+        "earlier",
+        "plane"
+      ],
+      "source": 7,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Which gate is for the second flight?",
+      "terms": [
+        "flight",
+        "gate",
+        "second"
+      ],
+      "source": 8,
+      "subset": "specific",
+      "excluded": [
+        8,
+        7,
+        18
+      ],
+      "included": [
+        99,
+        8,
+        7
+      ]
+    },
+    {
+      "question": "Where do we board the later plane?",
+      "terms": [
+        "board",
+        "later",
+        "plane"
+      ],
+      "source": 8,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Where is the blue adapter beside the printer?",
+      "terms": [
+        "adapter",
+        "beside",
+        "blue",
+        "printer"
+      ],
+      "source": 9,
+      "subset": "specific",
+      "excluded": [
+        9,
+        10
+      ],
+      "included": [
+        99,
+        9,
+        10
+      ]
+    },
+    {
+      "question": "Where did we put the blue converter?",
+      "terms": [
+        "blue",
+        "converter",
+        "put"
+      ],
+      "source": 9,
+      "subset": "reworded",
+      "excluded": [
+        9
+      ],
+      "included": [
+        99,
+        9
+      ]
+    },
+    {
+      "question": "Where is the black adapter beside the printer?",
+      "terms": [
+        "adapter",
+        "beside",
+        "black",
+        "printer"
+      ],
+      "source": 10,
+      "subset": "specific",
+      "excluded": [
+        10,
+        9
+      ],
+      "included": [
+        99,
+        10,
+        9
+      ]
+    },
+    {
+      "question": "Where did we put the dark converter?",
+      "terms": [
+        "converter",
+        "dark",
+        "put"
+      ],
+      "source": 10,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "What colour envelope holds the spare keys?",
+      "terms": [
+        "colour",
+        "envelope",
+        "holds",
+        "keys",
+        "spare"
+      ],
+      "source": 11,
+      "subset": "specific",
+      "excluded": [
+        11,
+        12
+      ],
+      "included": [
+        99,
+        11,
+        12
+      ]
+    },
+    {
+      "question": "Which shade was the packet with our extra key?",
+      "terms": [
+        "extra",
+        "key",
+        "packet",
+        "shade",
+        "with"
+      ],
+      "source": 11,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "What colour envelope holds the office keys?",
+      "terms": [
+        "colour",
+        "envelope",
+        "holds",
+        "keys",
+        "office"
+      ],
+      "source": 12,
+      "subset": "specific",
+      "excluded": [
+        12,
+        11
+      ],
+      "included": [
+        99,
+        12,
+        11
+      ]
+    },
+    {
+      "question": "Which shade was the packet with our workplace key?",
+      "terms": [
+        "key",
+        "packet",
+        "shade",
+        "with",
+        "workplace"
+      ],
+      "source": 12,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Which room is the design meeting in after lunch?",
+      "terms": [
+        "after",
+        "design",
+        "lunch",
+        "meeting",
+        "room"
+      ],
+      "source": 13,
+      "subset": "specific",
+      "excluded": [
+        13,
+        14
+      ],
+      "included": [
+        13,
+        99,
+        14
+      ]
+    },
+    {
+      "question": "Where is the planning discussion after eating?",
+      "terms": [
+        "after",
+        "discussion",
+        "eating",
+        "planning"
+      ],
+      "source": 13,
+      "subset": "reworded",
+      "excluded": [
+        13
+      ],
+      "included": [
+        99,
+        13
+      ]
+    },
+    {
+      "question": "Which room is the budget meeting in before lunch?",
+      "terms": [
+        "before",
+        "budget",
+        "lunch",
+        "meeting",
+        "room"
+      ],
+      "source": 14,
+      "subset": "specific",
+      "excluded": [
+        14,
+        13,
+        17
+      ],
+      "included": [
+        14,
+        99,
+        13
+      ]
+    },
+    {
+      "question": "Where is the finance discussion before eating?",
+      "terms": [
+        "before",
+        "discussion",
+        "eating",
+        "finance"
+      ],
+      "source": 14,
+      "subset": "reworded",
+      "excluded": [
+        14,
+        17,
+        18
+      ],
+      "included": [
+        99,
+        14,
+        17
+      ]
+    },
+    {
+      "question": "What is the Tuesday delivery address on King Street?",
+      "terms": [
+        "address",
+        "delivery",
+        "king",
+        "street",
+        "tuesday"
+      ],
+      "source": 15,
+      "subset": "specific",
+      "excluded": [
+        15,
+        16,
+        1
+      ],
+      "included": [
+        99,
+        15,
+        16
+      ]
+    },
+    {
+      "question": "Where should the parcel go on Tuesday?",
+      "terms": [
+        "parcel",
+        "should",
+        "tuesday"
+      ],
+      "source": 15,
+      "subset": "reworded",
+      "excluded": [
+        15,
+        1
+      ],
+      "included": [
+        99,
+        15,
+        1
+      ]
+    },
+    {
+      "question": "What is the Sunday delivery address on Lake Street?",
+      "terms": [
+        "address",
+        "delivery",
+        "lake",
+        "street",
+        "sunday"
+      ],
+      "source": 16,
+      "subset": "specific",
+      "excluded": [
+        16,
+        15
+      ],
+      "included": [
+        99,
+        16,
+        15
+      ]
+    },
+    {
+      "question": "Where should the weekend parcel go?",
+      "terms": [
+        "parcel",
+        "should",
+        "weekend"
+      ],
+      "source": 16,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Which setting does the meter need before the first reading?",
+      "terms": [
+        "before",
+        "first",
+        "meter",
+        "need",
+        "reading",
+        "setting"
+      ],
+      "source": 17,
+      "subset": "specific",
+      "excluded": [
+        17,
+        18,
+        7
+      ],
+      "included": [
+        99,
+        17,
+        18
+      ]
+    },
+    {
+      "question": "What unit do we select on the initial measurement?",
+      "terms": [
+        "initial",
+        "measurement",
+        "select",
+        "unit"
+      ],
+      "source": 17,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Which setting does the meter need before the second reading?",
+      "terms": [
+        "before",
+        "meter",
+        "need",
+        "reading",
+        "second",
+        "setting"
+      ],
+      "source": 18,
+      "subset": "specific",
+      "excluded": [
+        18,
+        17,
+        8
+      ],
+      "included": [
+        99,
+        18,
+        17
+      ]
+    },
+    {
+      "question": "What unit do we select on the next measurement?",
+      "terms": [
+        "measurement",
+        "next",
+        "select",
+        "unit"
+      ],
+      "source": 18,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Which shelf holds the camera battery while it charges?",
+      "terms": [
+        "battery",
+        "camera",
+        "charges",
+        "holds",
+        "shelf"
+      ],
+      "source": 19,
+      "subset": "specific",
+      "excluded": [
+        19,
+        20
+      ],
+      "included": [
+        99,
+        19,
+        20
+      ]
+    },
+    {
+      "question": "Where do we recharge the video power pack?",
+      "terms": [
+        "pack",
+        "power",
+        "recharge",
+        "video"
+      ],
+      "source": 19,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Which shelf holds the display battery while it charges?",
+      "terms": [
+        "battery",
+        "charges",
+        "display",
+        "holds",
+        "shelf"
+      ],
+      "source": 20,
+      "subset": "specific",
+      "excluded": [
+        20,
+        19
+      ],
+      "included": [
+        99,
+        20,
+        19
+      ]
+    },
+    {
+      "question": "Where do we recharge the screen power pack?",
+      "terms": [
+        "pack",
+        "power",
+        "recharge",
+        "screen"
+      ],
+      "source": 20,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Who is bringing the silver tripod for the demo?",
+      "terms": [
+        "bringing",
+        "demo",
+        "silver",
+        "tripod"
+      ],
+      "source": 21,
+      "subset": "specific",
+      "excluded": [
+        21,
+        22
+      ],
+      "included": [
+        21,
+        99,
+        22
+      ]
+    },
+    {
+      "question": "Who will carry the photography stand?",
+      "terms": [
+        "carry",
+        "photography",
+        "stand"
+      ],
+      "source": 21,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "Who is bringing the yellow poster for the demo?",
+      "terms": [
+        "bringing",
+        "demo",
+        "poster",
+        "yellow"
+      ],
+      "source": 22,
+      "subset": "specific",
+      "excluded": [
+        22,
+        21
+      ],
+      "included": [
+        22,
+        99,
+        21
+      ]
+    },
+    {
+      "question": "Who will carry the presentation sign?",
+      "terms": [
+        "carry",
+        "presentation",
+        "sign"
+      ],
+      "source": 22,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "When does the morning train to Toronto leave?",
+      "terms": [
+        "leave",
+        "morning",
+        "toronto",
+        "train"
+      ],
+      "source": 23,
+      "subset": "specific",
+      "excluded": [
+        23,
+        24,
+        5
+      ],
+      "included": [
+        99,
+        23,
+        24
+      ]
+    },
+    {
+      "question": "What time does the early rail service depart?",
+      "terms": [
+        "depart",
+        "early",
+        "rail",
+        "service",
+        "time"
+      ],
+      "source": 23,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "When does the evening train to Toronto leave?",
+      "terms": [
+        "evening",
+        "leave",
+        "toronto",
+        "train"
+      ],
+      "source": 24,
+      "subset": "specific",
+      "excluded": [
+        24,
+        23,
+        5
+      ],
+      "included": [
+        99,
+        24,
+        23
+      ]
+    },
+    {
+      "question": "What time does the last rail service depart?",
+      "terms": [
+        "depart",
+        "last",
+        "rail",
+        "service",
+        "time"
+      ],
+      "source": 24,
+      "subset": "reworded",
+      "excluded": [],
+      "included": [
+        99
+      ]
+    },
+    {
+      "question": "What is the robotics lab door code?",
+      "terms": [
+        "code",
+        "door",
+        "lab",
+        "robotics"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        1,
+        2
+      ],
+      "included": [
+        99,
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Who teaches the controls tutorial?",
+      "terms": [
+        "controls",
+        "teaches",
+        "tutorial"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        3,
+        4
+      ],
+      "included": [
+        99,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "What seat did Maya reserve on the train?",
+      "terms": [
+        "maya",
+        "reserve",
+        "seat",
+        "train"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        5,
+        23,
+        24
+      ],
+      "included": [
+        99,
+        5,
+        23
+      ]
+    },
+    {
+      "question": "How much did the second flight cost?",
+      "terms": [
+        "cost",
+        "flight",
+        "much",
+        "second"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        8,
+        7,
+        18
+      ],
+      "included": [
+        99,
+        8,
+        7
+      ]
+    },
+    {
+      "question": "What brand is the blue adapter?",
+      "terms": [
+        "adapter",
+        "blue",
+        "brand"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        9,
+        10
+      ],
+      "included": [
+        99,
+        9,
+        10
+      ]
+    },
+    {
+      "question": "Who bought the envelope for the office keys?",
+      "terms": [
+        "bought",
+        "envelope",
+        "keys",
+        "office"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        12,
+        11
+      ],
+      "included": [
+        99,
+        12,
+        11
+      ]
+    },
+    {
+      "question": "Who chaired the design meeting?",
+      "terms": [
+        "chaired",
+        "design",
+        "meeting"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        13,
+        14
+      ],
+      "included": [
+        99,
+        13,
+        14
+      ]
+    },
+    {
+      "question": "What is the postal code for the Sunday delivery?",
+      "terms": [
+        "code",
+        "delivery",
+        "postal",
+        "sunday"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        16,
+        15
+      ],
+      "included": [
+        99,
+        16,
+        15
+      ]
+    },
+    {
+      "question": "What is the meter serial number?",
+      "terms": [
+        "meter",
+        "number",
+        "serial"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        17,
+        18
+      ],
+      "included": [
+        99,
+        17,
+        18
+      ]
+    },
+    {
+      "question": "What is the camera battery capacity?",
+      "terms": [
+        "battery",
+        "camera",
+        "capacity"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        19,
+        20
+      ],
+      "included": [
+        99,
+        19,
+        20
+      ]
+    },
+    {
+      "question": "How tall is the silver tripod?",
+      "terms": [
+        "silver",
+        "tall",
+        "tripod"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        21
+      ],
+      "included": [
+        99,
+        21
+      ]
+    },
+    {
+      "question": "Which platform serves the Toronto train?",
+      "terms": [
+        "platform",
+        "serves",
+        "toronto",
+        "train"
+      ],
+      "source": null,
+      "subset": "absent",
+      "excluded": [
+        23,
+        24,
+        5
+      ],
+      "included": [
+        99,
+        23,
+        24
+      ]
+    }
+  ]
+}

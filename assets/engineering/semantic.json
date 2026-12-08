@@ -1,0 +1,1816 @@
+{
+  "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "runtime": [
+    "1.32.0",
+    "0.23.3",
+    "1.16.1",
+    "2.5.5"
+  ],
+  "summary": {
+    "all": {
+      "ids": {
+        "specific": {
+          "n": 24,
+          "top1": 24,
+          "top3": 24,
+          "self_first": 0
+        },
+        "reworded": {
+          "n": 24,
+          "top1": 22,
+          "top3": 23,
+          "self_first": 0
+        },
+        "all": {
+          "n": 48,
+          "top1": 46,
+          "top3": 47,
+          "self_first": 0
+        }
+      },
+      "fts": {
+        "specific": {
+          "n": 24,
+          "top1": 24,
+          "top3": 24,
+          "self_first": 0
+        },
+        "reworded": {
+          "n": 24,
+          "top1": 9,
+          "top3": 10,
+          "self_first": 0
+        },
+        "all": {
+          "n": 48,
+          "top1": 33,
+          "top3": 34,
+          "self_first": 0
+        }
+      },
+      "including_ask": {
+        "specific": {
+          "n": 24,
+          "top1": 0,
+          "top3": 24,
+          "self_first": 24
+        },
+        "reworded": {
+          "n": 24,
+          "top1": 0,
+          "top3": 23,
+          "self_first": 24
+        },
+        "all": {
+          "n": 48,
+          "top1": 0,
+          "top3": 47,
+          "self_first": 48
+        }
+      },
+      "gate": {
+        "threshold": 0.688883900642395,
+        "positive_n": 48,
+        "accepted": 26,
+        "correct_first_accepted": 26,
+        "accepted_with_hit3": 26,
+        "negative_n": 12,
+        "false_accepts": 1
+      }
+    },
+    "calibration": {
+      "ids": {
+        "specific": {
+          "n": 12,
+          "top1": 12,
+          "top3": 12,
+          "self_first": 0
+        },
+        "reworded": {
+          "n": 12,
+          "top1": 11,
+          "top3": 11,
+          "self_first": 0
+        },
+        "all": {
+          "n": 24,
+          "top1": 23,
+          "top3": 23,
+          "self_first": 0
+        }
+      },
+      "fts": {
+        "specific": {
+          "n": 12,
+          "top1": 12,
+          "top3": 12,
+          "self_first": 0
+        },
+        "reworded": {
+          "n": 12,
+          "top1": 6,
+          "top3": 7,
+          "self_first": 0
+        },
+        "all": {
+          "n": 24,
+          "top1": 18,
+          "top3": 19,
+          "self_first": 0
+        }
+      },
+      "including_ask": {
+        "specific": {
+          "n": 12,
+          "top1": 0,
+          "top3": 12,
+          "self_first": 12
+        },
+        "reworded": {
+          "n": 12,
+          "top1": 0,
+          "top3": 11,
+          "self_first": 12
+        },
+        "all": {
+          "n": 24,
+          "top1": 0,
+          "top3": 23,
+          "self_first": 24
+        }
+      },
+      "gate": {
+        "threshold": 0.688883900642395,
+        "positive_n": 24,
+        "accepted": 13,
+        "correct_first_accepted": 13,
+        "accepted_with_hit3": 13,
+        "negative_n": 6,
+        "false_accepts": 0
+      }
+    },
+    "test": {
+      "ids": {
+        "specific": {
+          "n": 12,
+          "top1": 12,
+          "top3": 12,
+          "self_first": 0
+        },
+        "reworded": {
+          "n": 12,
+          "top1": 11,
+          "top3": 12,
+          "self_first": 0
+        },
+        "all": {
+          "n": 24,
+          "top1": 23,
+          "top3": 24,
+          "self_first": 0
+        }
+      },
+      "fts": {
+        "specific": {
+          "n": 12,
+          "top1": 12,
+          "top3": 12,
+          "self_first": 0
+        },
+        "reworded": {
+          "n": 12,
+          "top1": 3,
+          "top3": 3,
+          "self_first": 0
+        },
+        "all": {
+          "n": 24,
+          "top1": 15,
+          "top3": 15,
+          "self_first": 0
+        }
+      },
+      "including_ask": {
+        "specific": {
+          "n": 12,
+          "top1": 0,
+          "top3": 12,
+          "self_first": 12
+        },
+        "reworded": {
+          "n": 12,
+          "top1": 0,
+          "top3": 12,
+          "self_first": 12
+        },
+        "all": {
+          "n": 24,
+          "top1": 0,
+          "top3": 24,
+          "self_first": 24
+        }
+      },
+      "gate": {
+        "threshold": 0.688883900642395,
+        "positive_n": 24,
+        "accepted": 13,
+        "correct_first_accepted": 13,
+        "accepted_with_hit3": 13,
+        "negative_n": 6,
+        "false_accepts": 1
+      }
+    }
+  },
+  "timing": {
+    "n": 60,
+    "warmup": 5,
+    "median_ms": 7.686896,
+    "p95_ms": 11.487958
+  },
+  "trials": [
+    {
+      "question": "Which building hosts the robotics lab on Tuesday?",
+      "source": 1,
+      "topic": 1,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        1,
+        2,
+        15
+      ],
+      "ids": [
+        1,
+        2,
+        15
+      ],
+      "scores": [
+        0.7643534541130066,
+        0.6456575989723206,
+        0.5410075187683105
+      ],
+      "including_ask": [
+        25,
+        1,
+        2
+      ],
+      "ms": 8.849
+    },
+    {
+      "question": "Where do we have the Tuesday robot practical?",
+      "source": 1,
+      "topic": 1,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        15,
+        1
+      ],
+      "ids": [
+        1,
+        15,
+        2
+      ],
+      "scores": [
+        0.6938647031784058,
+        0.5805830955505371,
+        0.5798676013946533
+      ],
+      "including_ask": [
+        25,
+        1,
+        15
+      ],
+      "ms": 8.805084
+    },
+    {
+      "question": "Which building hosts the robotics lab on Friday?",
+      "source": 2,
+      "topic": 1,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        2,
+        1
+      ],
+      "ids": [
+        2,
+        1,
+        4
+      ],
+      "scores": [
+        0.7558529376983643,
+        0.6311990022659302,
+        0.4730427861213684
+      ],
+      "including_ask": [
+        25,
+        2,
+        1
+      ],
+      "ms": 7.984458
+    },
+    {
+      "question": "Where do we have the Friday robot practical?",
+      "source": 2,
+      "topic": 1,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        2
+      ],
+      "ids": [
+        2,
+        1,
+        4
+      ],
+      "scores": [
+        0.6879315972328186,
+        0.5607141256332397,
+        0.5160252451896667
+      ],
+      "including_ask": [
+        25,
+        2,
+        1
+      ],
+      "ms": 8.473209
+    },
+    {
+      "question": "When does the Monday controls tutorial start?",
+      "source": 3,
+      "topic": 2,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        3,
+        4
+      ],
+      "ids": [
+        3,
+        4,
+        2
+      ],
+      "scores": [
+        0.842779278755188,
+        0.781090259552002,
+        0.4569201171398163
+      ],
+      "including_ask": [
+        25,
+        3,
+        4
+      ],
+      "ms": 7.680375
+    },
+    {
+      "question": "What time is the Monday feedback class?",
+      "source": 3,
+      "topic": 2,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [
+        3
+      ],
+      "ids": [
+        3,
+        4,
+        16
+      ],
+      "scores": [
+        0.6717638373374939,
+        0.5956137776374817,
+        0.4741003215312958
+      ],
+      "including_ask": [
+        25,
+        3,
+        4
+      ],
+      "ms": 7.478333
+    },
+    {
+      "question": "When does the Thursday controls tutorial start?",
+      "source": 4,
+      "topic": 2,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        4,
+        3
+      ],
+      "ids": [
+        4,
+        3,
+        2
+      ],
+      "scores": [
+        0.871330976486206,
+        0.7171413898468018,
+        0.47969430685043335
+      ],
+      "including_ask": [
+        25,
+        4,
+        3
+      ],
+      "ms": 8.204209
+    },
+    {
+      "question": "What time is the Thursday feedback class?",
+      "source": 4,
+      "topic": 2,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [
+        4
+      ],
+      "ids": [
+        4,
+        3,
+        2
+      ],
+      "scores": [
+        0.695458710193634,
+        0.5481399297714233,
+        0.48896318674087524
+      ],
+      "including_ask": [
+        25,
+        4,
+        3
+      ],
+      "ms": 7.34575
+    },
+    {
+      "question": "Which city will Maya visit during winter break?",
+      "source": 5,
+      "topic": 3,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        5,
+        6
+      ],
+      "ids": [
+        5,
+        6,
+        21
+      ],
+      "scores": [
+        0.8170573115348816,
+        0.6466774940490723,
+        0.41880345344543457
+      ],
+      "including_ask": [
+        25,
+        5,
+        6
+      ],
+      "ms": 8.044125
+    },
+    {
+      "question": "Where is Maya going for the holidays?",
+      "source": 5,
+      "topic": 3,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        5
+      ],
+      "ids": [
+        5,
+        6,
+        21
+      ],
+      "scores": [
+        0.6730622053146362,
+        0.4641059637069702,
+        0.44546329975128174
+      ],
+      "including_ask": [
+        25,
+        5,
+        6
+      ],
+      "ms": 7.234709
+    },
+    {
+      "question": "Which city will Noah visit during winter break?",
+      "source": 6,
+      "topic": 3,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        6,
+        5
+      ],
+      "ids": [
+        6,
+        5,
+        1
+      ],
+      "scores": [
+        0.8047624230384827,
+        0.6551041007041931,
+        0.4510709047317505
+      ],
+      "including_ask": [
+        25,
+        6,
+        5
+      ],
+      "ms": 7.693417
+    },
+    {
+      "question": "Where is Noah going for the holidays?",
+      "source": 6,
+      "topic": 3,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        6
+      ],
+      "ids": [
+        6,
+        5,
+        16
+      ],
+      "scores": [
+        0.665005087852478,
+        0.4859771728515625,
+        0.4681859016418457
+      ],
+      "including_ask": [
+        25,
+        6,
+        5
+      ],
+      "ms": 7.530875
+    },
+    {
+      "question": "Which gate is for the first flight?",
+      "source": 7,
+      "topic": 4,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        7,
+        8,
+        17
+      ],
+      "ids": [
+        7,
+        8,
+        4
+      ],
+      "scores": [
+        0.6792179942131042,
+        0.6287078261375427,
+        0.5094218850135803
+      ],
+      "including_ask": [
+        25,
+        7,
+        8
+      ],
+      "ms": 7.481
+    },
+    {
+      "question": "Where do we board the earlier plane?",
+      "source": 7,
+      "topic": 4,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        8,
+        7,
+        4
+      ],
+      "scores": [
+        0.579343318939209,
+        0.5783084630966187,
+        0.5138742327690125
+      ],
+      "including_ask": [
+        25,
+        8,
+        7
+      ],
+      "ms": 6.937875
+    },
+    {
+      "question": "Which gate is for the second flight?",
+      "source": 8,
+      "topic": 4,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        8,
+        7,
+        18
+      ],
+      "ids": [
+        8,
+        7,
+        18
+      ],
+      "scores": [
+        0.7208307981491089,
+        0.5806435346603394,
+        0.4794512391090393
+      ],
+      "including_ask": [
+        25,
+        8,
+        7
+      ],
+      "ms": 7.312875
+    },
+    {
+      "question": "Where do we board the later plane?",
+      "source": 8,
+      "topic": 4,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        8,
+        7,
+        4
+      ],
+      "scores": [
+        0.5654579401016235,
+        0.5465083122253418,
+        0.5018000602722168
+      ],
+      "including_ask": [
+        25,
+        8,
+        7
+      ],
+      "ms": 7.097208
+    },
+    {
+      "question": "Where is the blue adapter beside the printer?",
+      "source": 9,
+      "topic": 5,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        9,
+        10
+      ],
+      "ids": [
+        9,
+        10,
+        20
+      ],
+      "scores": [
+        0.8859946727752686,
+        0.8098369836807251,
+        0.5334043502807617
+      ],
+      "including_ask": [
+        25,
+        9,
+        10
+      ],
+      "ms": 7.617792
+    },
+    {
+      "question": "Where did we put the blue converter?",
+      "source": 9,
+      "topic": 5,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        9
+      ],
+      "ids": [
+        9,
+        10,
+        11
+      ],
+      "scores": [
+        0.6236803531646729,
+        0.5633647441864014,
+        0.47956952452659607
+      ],
+      "including_ask": [
+        25,
+        9,
+        10
+      ],
+      "ms": 7.977167
+    },
+    {
+      "question": "Where is the black adapter beside the printer?",
+      "source": 10,
+      "topic": 5,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        10,
+        9
+      ],
+      "ids": [
+        10,
+        9,
+        19
+      ],
+      "scores": [
+        0.8775899410247803,
+        0.7826473712921143,
+        0.5385976433753967
+      ],
+      "including_ask": [
+        25,
+        10,
+        9
+      ],
+      "ms": 7.853833
+    },
+    {
+      "question": "Where did we put the dark converter?",
+      "source": 10,
+      "topic": 5,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        10,
+        9,
+        11
+      ],
+      "scores": [
+        0.5694699287414551,
+        0.4670334756374359,
+        0.4668475389480591
+      ],
+      "including_ask": [
+        25,
+        10,
+        9
+      ],
+      "ms": 8.693375
+    },
+    {
+      "question": "What colour envelope holds the spare keys?",
+      "source": 11,
+      "topic": 6,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        11,
+        12
+      ],
+      "ids": [
+        11,
+        12,
+        10
+      ],
+      "scores": [
+        0.7570606470108032,
+        0.6544312834739685,
+        0.5472652316093445
+      ],
+      "including_ask": [
+        25,
+        11,
+        12
+      ],
+      "ms": 8.621
+    },
+    {
+      "question": "Which shade was the packet with our extra key?",
+      "source": 11,
+      "topic": 6,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        11,
+        12,
+        10
+      ],
+      "scores": [
+        0.6028827428817749,
+        0.552186131477356,
+        0.48414862155914307
+      ],
+      "including_ask": [
+        25,
+        11,
+        12
+      ],
+      "ms": 9.8895
+    },
+    {
+      "question": "What colour envelope holds the office keys?",
+      "source": 12,
+      "topic": 6,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        12,
+        11
+      ],
+      "ids": [
+        12,
+        11,
+        9
+      ],
+      "scores": [
+        0.7280459403991699,
+        0.6736072301864624,
+        0.571419358253479
+      ],
+      "including_ask": [
+        25,
+        12,
+        11
+      ],
+      "ms": 6.793042
+    },
+    {
+      "question": "Which shade was the packet with our workplace key?",
+      "source": 12,
+      "topic": 6,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        12,
+        11,
+        10
+      ],
+      "scores": [
+        0.5804398655891418,
+        0.5639954805374146,
+        0.5089097023010254
+      ],
+      "including_ask": [
+        25,
+        12,
+        11
+      ],
+      "ms": 15.549417
+    },
+    {
+      "question": "Which room is the design meeting in after lunch?",
+      "source": 13,
+      "topic": 7,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        13,
+        14
+      ],
+      "ids": [
+        13,
+        14,
+        2
+      ],
+      "scores": [
+        0.8081099987030029,
+        0.6115120649337769,
+        0.5181472301483154
+      ],
+      "including_ask": [
+        25,
+        13,
+        14
+      ],
+      "ms": 8.444667
+    },
+    {
+      "question": "Where is the planning discussion after eating?",
+      "source": 13,
+      "topic": 7,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        13
+      ],
+      "ids": [
+        13,
+        14,
+        4
+      ],
+      "scores": [
+        0.6264573335647583,
+        0.5844267010688782,
+        0.47858548164367676
+      ],
+      "including_ask": [
+        25,
+        13,
+        14
+      ],
+      "ms": 7.6405
+    },
+    {
+      "question": "Which room is the budget meeting in before lunch?",
+      "source": 14,
+      "topic": 7,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        14,
+        13,
+        17
+      ],
+      "ids": [
+        14,
+        13,
+        9
+      ],
+      "scores": [
+        0.7928975820541382,
+        0.6672334671020508,
+        0.5278159976005554
+      ],
+      "including_ask": [
+        25,
+        14,
+        13
+      ],
+      "ms": 7.395167
+    },
+    {
+      "question": "Where is the finance discussion before eating?",
+      "source": 14,
+      "topic": 7,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [
+        14,
+        17,
+        18
+      ],
+      "ids": [
+        14,
+        13,
+        17
+      ],
+      "scores": [
+        0.5914673805236816,
+        0.49509772658348083,
+        0.4929535984992981
+      ],
+      "including_ask": [
+        25,
+        14,
+        13
+      ],
+      "ms": 12.466209
+    },
+    {
+      "question": "What is the Tuesday delivery address on King Street?",
+      "source": 15,
+      "topic": 8,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        15,
+        16,
+        1
+      ],
+      "ids": [
+        15,
+        16,
+        1
+      ],
+      "scores": [
+        0.8220884799957275,
+        0.583791196346283,
+        0.49753642082214355
+      ],
+      "including_ask": [
+        25,
+        15,
+        16
+      ],
+      "ms": 17.030792
+    },
+    {
+      "question": "Where should the parcel go on Tuesday?",
+      "source": 15,
+      "topic": 8,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [
+        15,
+        1
+      ],
+      "ids": [
+        15,
+        16,
+        1
+      ],
+      "scores": [
+        0.7293983697891235,
+        0.5382615327835083,
+        0.5097343921661377
+      ],
+      "including_ask": [
+        25,
+        15,
+        16
+      ],
+      "ms": 7.184417
+    },
+    {
+      "question": "What is the Sunday delivery address on Lake Street?",
+      "source": 16,
+      "topic": 8,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        16,
+        15
+      ],
+      "ids": [
+        16,
+        15,
+        2
+      ],
+      "scores": [
+        0.8153477907180786,
+        0.6095497608184814,
+        0.4448338747024536
+      ],
+      "including_ask": [
+        25,
+        16,
+        15
+      ],
+      "ms": 8.811625
+    },
+    {
+      "question": "Where should the weekend parcel go?",
+      "source": 16,
+      "topic": 8,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        16,
+        15,
+        3
+      ],
+      "scores": [
+        0.5804034471511841,
+        0.565277099609375,
+        0.4497307240962982
+      ],
+      "including_ask": [
+        25,
+        16,
+        15
+      ],
+      "ms": 6.891792
+    },
+    {
+      "question": "Which setting does the meter need before the first reading?",
+      "source": 17,
+      "topic": 9,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        17,
+        18,
+        7
+      ],
+      "ids": [
+        17,
+        18,
+        4
+      ],
+      "scores": [
+        0.8722922801971436,
+        0.820713222026825,
+        0.5312666893005371
+      ],
+      "including_ask": [
+        25,
+        17,
+        18
+      ],
+      "ms": 11.487958
+    },
+    {
+      "question": "What unit do we select on the initial measurement?",
+      "source": 17,
+      "topic": 9,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        17,
+        18,
+        4
+      ],
+      "scores": [
+        0.6505089998245239,
+        0.6164880394935608,
+        0.5096522569656372
+      ],
+      "including_ask": [
+        25,
+        17,
+        18
+      ],
+      "ms": 7.237542
+    },
+    {
+      "question": "Which setting does the meter need before the second reading?",
+      "source": 18,
+      "topic": 9,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        18,
+        17,
+        8
+      ],
+      "ids": [
+        18,
+        17,
+        20
+      ],
+      "scores": [
+        0.864655613899231,
+        0.8469699025154114,
+        0.5189094543457031
+      ],
+      "including_ask": [
+        25,
+        18,
+        17
+      ],
+      "ms": 8.692667
+    },
+    {
+      "question": "What unit do we select on the next measurement?",
+      "source": 18,
+      "topic": 9,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        18,
+        17,
+        2
+      ],
+      "scores": [
+        0.6032516360282898,
+        0.5929945111274719,
+        0.46966901421546936
+      ],
+      "including_ask": [
+        25,
+        18,
+        17
+      ],
+      "ms": 7.858667
+    },
+    {
+      "question": "Which shelf holds the camera battery while it charges?",
+      "source": 19,
+      "topic": 10,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        19,
+        20
+      ],
+      "ids": [
+        19,
+        20,
+        10
+      ],
+      "scores": [
+        0.8412989377975464,
+        0.7859289646148682,
+        0.604327917098999
+      ],
+      "including_ask": [
+        25,
+        19,
+        20
+      ],
+      "ms": 7.991958
+    },
+    {
+      "question": "Where do we recharge the video power pack?",
+      "source": 19,
+      "topic": 10,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        19,
+        20,
+        10
+      ],
+      "scores": [
+        0.6047321557998657,
+        0.5806431770324707,
+        0.5461595058441162
+      ],
+      "including_ask": [
+        25,
+        19,
+        20
+      ],
+      "ms": 8.093792
+    },
+    {
+      "question": "Which shelf holds the display battery while it charges?",
+      "source": 20,
+      "topic": 10,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        20,
+        19
+      ],
+      "ids": [
+        20,
+        19,
+        10
+      ],
+      "scores": [
+        0.8591290712356567,
+        0.7625930309295654,
+        0.5944203734397888
+      ],
+      "including_ask": [
+        25,
+        20,
+        19
+      ],
+      "ms": 7.524083
+    },
+    {
+      "question": "Where do we recharge the screen power pack?",
+      "source": 20,
+      "topic": 10,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        20,
+        19,
+        10
+      ],
+      "scores": [
+        0.6376057863235474,
+        0.5822803974151611,
+        0.5448441505432129
+      ],
+      "including_ask": [
+        25,
+        20,
+        19
+      ],
+      "ms": 8.246125
+    },
+    {
+      "question": "Who is bringing the silver tripod for the demo?",
+      "source": 21,
+      "topic": 11,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        21,
+        22
+      ],
+      "ids": [
+        21,
+        22,
+        19
+      ],
+      "scores": [
+        0.8288893103599548,
+        0.6135631799697876,
+        0.5037788152694702
+      ],
+      "including_ask": [
+        25,
+        21,
+        22
+      ],
+      "ms": 8.259042
+    },
+    {
+      "question": "Who will carry the photography stand?",
+      "source": 21,
+      "topic": 11,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        19,
+        10,
+        9
+      ],
+      "scores": [
+        0.5831509828567505,
+        0.5330950021743774,
+        0.5319398045539856
+      ],
+      "including_ask": [
+        25,
+        19,
+        10
+      ],
+      "ms": 6.82175
+    },
+    {
+      "question": "Who is bringing the yellow poster for the demo?",
+      "source": 22,
+      "topic": 11,
+      "split": "calibration",
+      "subset": "specific",
+      "fts": [
+        22,
+        21
+      ],
+      "ids": [
+        22,
+        21,
+        20
+      ],
+      "scores": [
+        0.8168225288391113,
+        0.604633092880249,
+        0.47681552171707153
+      ],
+      "including_ask": [
+        25,
+        22,
+        21
+      ],
+      "ms": 7.341916
+    },
+    {
+      "question": "Who will carry the presentation sign?",
+      "source": 22,
+      "topic": 11,
+      "split": "calibration",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        22,
+        21,
+        20
+      ],
+      "scores": [
+        0.6216721534729004,
+        0.5464637279510498,
+        0.4994508624076843
+      ],
+      "including_ask": [
+        25,
+        22,
+        21
+      ],
+      "ms": 7.037667
+    },
+    {
+      "question": "When does the morning train to Toronto leave?",
+      "source": 23,
+      "topic": 12,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        23,
+        24,
+        5
+      ],
+      "ids": [
+        23,
+        24,
+        8
+      ],
+      "scores": [
+        0.8311083912849426,
+        0.7503864765167236,
+        0.5604614019393921
+      ],
+      "including_ask": [
+        25,
+        23,
+        24
+      ],
+      "ms": 8.592417
+    },
+    {
+      "question": "What time does the early rail service depart?",
+      "source": 23,
+      "topic": 12,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        23,
+        24,
+        7
+      ],
+      "scores": [
+        0.5943255424499512,
+        0.5901641845703125,
+        0.5564953684806824
+      ],
+      "including_ask": [
+        25,
+        23,
+        24
+      ],
+      "ms": 7.898125
+    },
+    {
+      "question": "When does the evening train to Toronto leave?",
+      "source": 24,
+      "topic": 12,
+      "split": "test",
+      "subset": "specific",
+      "fts": [
+        24,
+        23,
+        5
+      ],
+      "ids": [
+        24,
+        23,
+        5
+      ],
+      "scores": [
+        0.8265470266342163,
+        0.762542188167572,
+        0.55593341588974
+      ],
+      "including_ask": [
+        25,
+        24,
+        23
+      ],
+      "ms": 7.978833
+    },
+    {
+      "question": "What time does the last rail service depart?",
+      "source": 24,
+      "topic": 12,
+      "split": "test",
+      "subset": "reworded",
+      "fts": [],
+      "ids": [
+        24,
+        23,
+        8
+      ],
+      "scores": [
+        0.6125584840774536,
+        0.5961006879806519,
+        0.5333231687545776
+      ],
+      "including_ask": [
+        25,
+        24,
+        23
+      ],
+      "ms": 7.967208
+    },
+    {
+      "question": "What is the robotics lab door code?",
+      "source": null,
+      "topic": 1,
+      "split": "calibration",
+      "subset": "absent",
+      "fts": [
+        1,
+        2
+      ],
+      "ids": [
+        2,
+        1,
+        10
+      ],
+      "scores": [
+        0.5680451393127441,
+        0.567873477935791,
+        0.4689694344997406
+      ],
+      "including_ask": [
+        25,
+        2,
+        1
+      ],
+      "ms": 6.972792
+    },
+    {
+      "question": "Who teaches the controls tutorial?",
+      "source": null,
+      "topic": 2,
+      "split": "test",
+      "subset": "absent",
+      "fts": [
+        3,
+        4
+      ],
+      "ids": [
+        4,
+        3,
+        21
+      ],
+      "scores": [
+        0.6814429759979248,
+        0.657709538936615,
+        0.42987197637557983
+      ],
+      "including_ask": [
+        25,
+        4,
+        3
+      ],
+      "ms": 6.939375
+    },
+    {
+      "question": "What seat did Maya reserve on the train?",
+      "source": null,
+      "topic": 3,
+      "split": "calibration",
+      "subset": "absent",
+      "fts": [
+        5,
+        23,
+        24
+      ],
+      "ids": [
+        5,
+        7,
+        8
+      ],
+      "scores": [
+        0.6156204342842102,
+        0.44399985671043396,
+        0.4328012466430664
+      ],
+      "including_ask": [
+        25,
+        5,
+        7
+      ],
+      "ms": 8.162541
+    },
+    {
+      "question": "How much did the second flight cost?",
+      "source": null,
+      "topic": 4,
+      "split": "test",
+      "subset": "absent",
+      "fts": [
+        8,
+        7,
+        18
+      ],
+      "ids": [
+        8,
+        7,
+        18
+      ],
+      "scores": [
+        0.6544835567474365,
+        0.5520894527435303,
+        0.43927645683288574
+      ],
+      "including_ask": [
+        25,
+        8,
+        7
+      ],
+      "ms": 7.249916
+    },
+    {
+      "question": "What brand is the blue adapter?",
+      "source": null,
+      "topic": 5,
+      "split": "calibration",
+      "subset": "absent",
+      "fts": [
+        9,
+        10
+      ],
+      "ids": [
+        9,
+        10,
+        20
+      ],
+      "scores": [
+        0.688883900642395,
+        0.587256908416748,
+        0.42103350162506104
+      ],
+      "including_ask": [
+        25,
+        9,
+        10
+      ],
+      "ms": 6.785333
+    },
+    {
+      "question": "Who bought the envelope for the office keys?",
+      "source": null,
+      "topic": 6,
+      "split": "test",
+      "subset": "absent",
+      "fts": [
+        12,
+        11
+      ],
+      "ids": [
+        12,
+        11,
+        10
+      ],
+      "scores": [
+        0.6876885890960693,
+        0.641282856464386,
+        0.5042648315429688
+      ],
+      "including_ask": [
+        25,
+        12,
+        11
+      ],
+      "ms": 8.069333
+    },
+    {
+      "question": "Who chaired the design meeting?",
+      "source": null,
+      "topic": 7,
+      "split": "calibration",
+      "subset": "absent",
+      "fts": [
+        13,
+        14
+      ],
+      "ids": [
+        13,
+        14,
+        2
+      ],
+      "scores": [
+        0.6287792921066284,
+        0.49889063835144043,
+        0.4563850164413452
+      ],
+      "including_ask": [
+        25,
+        13,
+        14
+      ],
+      "ms": 6.218
+    },
+    {
+      "question": "What is the postal code for the Sunday delivery?",
+      "source": null,
+      "topic": 8,
+      "split": "test",
+      "subset": "absent",
+      "fts": [
+        16,
+        15
+      ],
+      "ids": [
+        16,
+        15,
+        9
+      ],
+      "scores": [
+        0.7199782133102417,
+        0.62209153175354,
+        0.47702857851982117
+      ],
+      "including_ask": [
+        25,
+        16,
+        15
+      ],
+      "ms": 7.157416
+    },
+    {
+      "question": "What is the meter serial number?",
+      "source": null,
+      "topic": 9,
+      "split": "calibration",
+      "subset": "absent",
+      "fts": [
+        17,
+        18
+      ],
+      "ids": [
+        17,
+        18,
+        20
+      ],
+      "scores": [
+        0.618184506893158,
+        0.6035259962081909,
+        0.5275884866714478
+      ],
+      "including_ask": [
+        25,
+        17,
+        18
+      ],
+      "ms": 6.760834
+    },
+    {
+      "question": "What is the camera battery capacity?",
+      "source": null,
+      "topic": 10,
+      "split": "test",
+      "subset": "absent",
+      "fts": [
+        19,
+        20
+      ],
+      "ids": [
+        19,
+        20,
+        21
+      ],
+      "scores": [
+        0.6643379926681519,
+        0.5840935111045837,
+        0.46805208921432495
+      ],
+      "including_ask": [
+        25,
+        19,
+        20
+      ],
+      "ms": 6.822917
+    },
+    {
+      "question": "How tall is the silver tripod?",
+      "source": null,
+      "topic": 11,
+      "split": "calibration",
+      "subset": "absent",
+      "fts": [
+        21
+      ],
+      "ids": [
+        21,
+        19,
+        20
+      ],
+      "scores": [
+        0.6593582630157471,
+        0.4938056766986847,
+        0.47097525000572205
+      ],
+      "including_ask": [
+        25,
+        21,
+        19
+      ],
+      "ms": 7.426375
+    },
+    {
+      "question": "Which platform serves the Toronto train?",
+      "source": null,
+      "topic": 12,
+      "split": "test",
+      "subset": "absent",
+      "fts": [
+        23,
+        24,
+        5
+      ],
+      "ids": [
+        23,
+        24,
+        5
+      ],
+      "scores": [
+        0.6256945133209229,
+        0.6204724311828613,
+        0.4769256114959717
+      ],
+      "including_ask": [
+        25,
+        23,
+        24
+      ],
+      "ms": 6.860667
+    }
+  ]
+}

@@ -6,10 +6,10 @@
 // ============================================================
 const project = {
   name: "AR Episodic Memory Glasses",
-  description: "A proposed wearable system that captures user-enabled first-person video and audio, indexes recent moments, and helps a user retrieve a relevant event and replay its source clip. The design uses an off-head Raspberry Pi for capture and control and a laptop for indexing and search.",
+  description: "The wearer starts a recording, asks a question and replays the moment that supports the answer. Our design puts the camera, microphone and display on the glasses. A separate Raspberry Pi handles capture and a laptop searches the recordings.",
   currentPhase: "First-article preparation",
-  currentFocus: "Revise the microphone inlet and Record cover, repeat the capture test on the Pi, and prepare the integrated build.",
-  recordNotice: "The log follows the work from concept selection through the final design review and first-article planning.",
+  currentFocus: "Resolve the battery fit, print the revised controls and repeat the capture test on the Pi.",
+  recordNotice: "",
 };
 
 // These describe reported experience, not finalized work assignments.
@@ -153,12 +153,11 @@ const designLogs = [
     outcome: "AR glasses became the team's working direction, replacing the three-way concept shortlist for next week's presentation.",
     nextSteps: [{ task: "Research existing vision-based and memory-retrieval systems and record how this proposal differs.", owner: "" }, { task: "Refine an achievable AR-glasses MVP and bring it to the next professor meeting.", owner: "" }],
     resources: [
-      { title: "AR glasses design problem proposal · September 28", href: "assets/ar-episodic-memory-glasses-proposal-2026-09-28.pdf" },
       { title: "Concept discussion brief", href: "assets/mte481-concept-discussion-brief.pdf" },
     ],
     evidence: [],
   },
-  // Dates are week starts for retrospective group summaries.
+  // Weekly summaries use Mondays. artifactDate marks a dated design export or test, independent of meeting attendance.
   {
     "id": 6,
     "date": "2026-09-28",
@@ -352,7 +351,16 @@ const designLogs = [
       }
     ],
     "decisions": [],
-    "resources": [],
+    "resources": [
+      {
+        "title": "November 2 draft BOM and interface notes",
+        "href": "assets/fdp/preliminary-bom.pdf"
+      },
+      {
+        "title": "Draft BOM workbook",
+        "href": "assets/fdp/preliminary-bom.xlsx"
+      }
+    ],
     "evidence": []
   },
   {
@@ -403,8 +411,8 @@ const designLogs = [
     ],
     "membersPresent": [],
     "contributions": {},
-    "objective": "Use the preliminary design to define what the full prototype has to demonstrate.",
-    "workCompleted": "The PDP set a user-started recording, a natural-language query and a playable source clip as the core workflow. Its trade studies compared microcontroller, Linux and combined capture architectures, and local, cloud and hybrid processing. Presentation feedback asked for a clearer distinction between objectives and constraints, stronger hardware comparisons and more visuals. The detailed design used measurable targets and assembly views to address those points.",
+    "objective": "Define how to test each step from pressing Record to replaying a source clip.",
+    "workCompleted": "We broke the proposed recording and recall sequence into four tests. A short, staged event lets us check whether recording starts deliberately, whether the receiving device has the right media, whether search finds the event and whether replay supports the answer.",
     "outcome": "The detailed design could treat recording, device handoff, retrieval and playback as separate interfaces with their own checks.",
     "challenges": "The weights in the decision matrices reflected the prototype priorities. The rankings did not measure CPU capacity, power or response time on the full system.",
     "nextSteps": [
@@ -418,24 +426,39 @@ const designLogs = [
       }
     ],
     "decisions": [],
-    "resources": [
-      {
-        "title": "Preliminary Design Presentation",
-        "href": "assets/fdp/preliminary-design-presentation.pdf"
-      }
-    ],
-    "evidence": [
-      {
-        "src": "assets/fdp/pdp-verification-targets.webp",
-        "alt": "PDP table of proposed evaluation targets",
-        "caption": "PDP baseline for retrieval, response time, wearable limits and evidence handling."
-      },
-      {
-        "src": "assets/fdp/pdp-architecture-tradeoffs.webp",
-        "alt": "PDP software decision matrix",
-        "caption": "The local, cloud and hybrid alternatives considered at the PDP."
-      }
-    ]
+    "resources": [],
+    "evidence": [],
+    "dataTable": {
+      "title": "From a user action to a test",
+      "headers": [
+        "Action",
+        "Evidence to collect",
+        "Failure to check"
+      ],
+      "rows": [
+        [
+          "Start recording",
+          "Button event and first recorded sample",
+          "Capture before user input"
+        ],
+        [
+          "Transfer a clip",
+          "Session ID and timestamps",
+          "Missing or duplicated clip"
+        ],
+        [
+          "Ask a question",
+          "Rank of the labelled event",
+          "A related but incorrect event"
+        ],
+        [
+          "Replay the result",
+          "Source interval and spoken detail",
+          "Answer unsupported by the clip"
+        ]
+      ],
+      "note": ""
+    }
   },
   {
     "id": 14,
@@ -450,7 +473,7 @@ const designLogs = [
     "membersPresent": [],
     "contributions": {},
     "objective": "Identify the dimensions, connectors and power inputs that need confirmation before final part selection.",
-    "workCompleted": "The November 2 BOM explored an opaque monocular viewfinder, a separate camera and microphone, and direct laptop I/O. Its parts and interface notes made it possible to trace each cable and spot unknowns before modelling. Eye relief, visible obstruction, flex reach, connector placement and mounting space were the main comparison points for a see-through alternative.",
+    "workCompleted": "The November 2 parts list explored an opaque monocular viewfinder, a separate camera and microphone, and direct laptop I/O. Its parts and interface notes made it possible to trace each cable and spot unknowns before modelling. Eye relief, visible obstruction, flex reach, connector placement and mounting space were the main comparison points for a see-through alternative.",
     "outcome": "The review narrowed the next CAD work to eyepiece location, the front camera and mic packaging, and service access to the display electronics.",
     "challenges": "The preliminary BOM used the earlier architecture and purchasing assumptions. Its prices and component choices describe that draft.",
     "nextSteps": [
@@ -474,21 +497,46 @@ const designLogs = [
         "href": "assets/fdp/preliminary-bom.xlsx"
       }
     ],
-    "evidence": []
+    "evidence": [],
+    "dataTable": {
+      "title": "Packaging questions from the draft bill of materials",
+      "headers": [
+        "Part",
+        "Draft approach",
+        "Open question"
+      ],
+      "rows": [
+        [
+          "Eyepiece",
+          "Opaque HDMI viewfinder",
+          "How much of the wearer’s view does the housing obstruct?"
+        ],
+        [
+          "Camera",
+          "Separate head and bridge",
+          "Can the original flex reach the board through the arm?"
+        ],
+        [
+          "Microphone",
+          "Independent inlet",
+          "Does the housing leave a clear path to the board port?"
+        ]
+      ],
+      "note": ""
+    }
   },
   {
     "id": 15,
-    "date": "2026-11-23",
+    "date": "2026-11-28",
     "title": "R01 and R02 frame drafts",
     "type": "CAD iteration",
-    "weekSummary": true,
     "tags": [
       "Mechanical"
     ],
     "membersPresent": [],
     "contributions": {},
     "objective": "Check the frame proportions and compare the optical cartridge with the space available beside the wearer’s eye.",
-    "workCompleted": "R01 and R01a established the front frame, arms and first package volumes. R02 added an explicit optical cartridge and a wearer-side view so the view direction, aperture and mechanical stack could be reviewed together. The draft STEP exports and renders show the progression from a frame envelope to a more detailed assembly.",
+    "workCompleted": "The R01 and R01a models locate the camera, microphone and adjustable display relative to the rims. In R02, a mirror folds the optical path into a separate cartridge. The model places the aperture 28.3 mm from the eye reference, roughly 20° to the side and 22° above the forward gaze. That offset made the cartridge position a priority for the next design.",
     "outcome": "The optical package became a distinct assembly. The model made the consequences of eyepiece position and housing size visible before committing to a vendor module.",
     "challenges": "The R02 optical surfaces represented a concept. Supplier fit and image quality had to be established for the selected kit.",
     "nextSteps": [
@@ -506,13 +554,22 @@ const designLogs = [
       {
         "title": "R01, R01a and R02 STEP models",
         "href": "assets/fdp/r01-r02-draft-cad.zip"
+      },
+      {
+        "title": "R02 dimensions and sightline geometry · JSON",
+        "href": "assets/engineering/r02-metrics.json"
       }
     ],
     "evidence": [
       {
-        "src": "assets/fdp/r01-frame.webp",
-        "alt": "Early R01 frame CAD preview",
-        "caption": "R01 frame envelope and initial component placement."
+        "src": "assets/engineering/R01.webp",
+        "alt": "R01 · The adjustable, opaque display sits above the open rim.",
+        "caption": "R01 · The adjustable, opaque display sits above the open rim."
+      },
+      {
+        "src": "assets/engineering/R01a.webp",
+        "alt": "R01a · A second mount layout keeps the same overall frame envelope.",
+        "caption": "R01a · The second draft revisits the mount and the eyepiece cradle."
       },
       {
         "src": "assets/fdp/r02-frame.webp",
@@ -523,25 +580,20 @@ const designLogs = [
         "src": "assets/fdp/r02-optical-cartridge.webp",
         "alt": "Exploded study of the R02 optical cartridge",
         "caption": "R02 optical stack used to review the aperture and module placement."
-      },
-      {
-        "src": "assets/fdp/r02-wearer-side.webp",
-        "alt": "Wearer-side render of the R02 eyewear",
-        "caption": "Wearer-side review of the cartridge and frame."
-      },
-      {
-        "src": "assets/fdp/r02-engineering-review.webp",
-        "alt": "Engineering review plate of the R02 concept",
-        "caption": "R02 packaging and optical review."
       }
+    ],
+    "artifactDate": true,
+    "models": [
+      "R01",
+      "R01a",
+      "R02"
     ]
   },
   {
     "id": 16,
-    "date": "2026-11-23",
+    "date": "2026-11-29",
     "title": "Select the R03 split between frame, Pi and laptop",
     "type": "System design",
-    "weekSummary": true,
     "tags": [
       "Research",
       "Electrical",
@@ -584,6 +636,18 @@ const designLogs = [
       {
         "title": "R03 engineering design and interface definitions",
         "href": "assets/fdp/r03-engineering-design.pdf"
+      },
+      {
+        "title": "R03 component volumes · JSON",
+        "href": "assets/engineering/volume-by-part.json"
+      },
+      {
+        "title": "Seven interface checks · JSON",
+        "href": "assets/engineering/r03-interfaces.json"
+      },
+      {
+        "title": "R03 CAD and board source files · ZIP",
+        "href": "assets/fdp/r03-design-package.zip"
       }
     ],
     "evidence": [
@@ -599,17 +663,25 @@ const designLogs = [
       },
       {
         "src": "assets/fdp/r03-wearer-side.webp",
-        "alt": "Wearer-side CAD render of the R03 glasses",
-        "caption": "Wearer-side view of the selected optical architecture."
+        "alt": "R03 from behind",
+        "caption": "The wearer’s right eye sits behind the waveguide."
+      },
+      {
+        "src": "assets/fdp/r03-enclosure.webp",
+        "alt": "Original R03 Pi housing with vented lid",
+        "caption": "The first Pi housing predates the larger portable battery case."
       }
+    ],
+    "artifactDate": true,
+    "models": [
+      "R03"
     ]
   },
   {
     "id": 17,
-    "date": "2026-11-23",
+    "date": "2026-11-29",
     "title": "R03 schematics, board layout and release checks",
     "type": "Electronics and CAD package",
-    "weekSummary": true,
     "tags": [
       "Electrical",
       "Mechanical",
@@ -634,7 +706,7 @@ const designLogs = [
     "decisions": [],
     "resources": [
       {
-        "title": "R03 CAD, KiCad projects and engineering package",
+        "title": "R03 CAD, KiCad and fabrication exports · ZIP",
         "href": "assets/fdp/r03-design-package.zip"
       },
       {
@@ -652,42 +724,41 @@ const designLogs = [
       {
         "title": "Digital verification record",
         "href": "assets/fdp/r03-digital-verification.md"
+      },
+      {
+        "title": "Board BOMs, netlists and KiCad checks · ZIP",
+        "href": "assets/engineering/board-checks.zip"
       }
     ],
     "evidence": [
       {
-        "src": "assets/fdp/r03-pcb-overview.webp",
-        "alt": "Three R03 circuit board renders",
-        "caption": "R03 microphone, temple-control and Pi-interface boards."
+        "src": "assets/engineering/Mic_ENDPIECE.webp",
+        "alt": "Microphone endpiece · The board locates the bottom-port microphone.",
+        "caption": "Microphone endpiece · The board locates the bottom-port microphone."
       },
       {
-        "src": "assets/fdp/r03-pcb-closeups.webp",
-        "alt": "Close-up renders of the R03 circuit boards",
-        "caption": "Component placement and connector access."
+        "src": "assets/engineering/mic_underside.webp",
+        "alt": "Board underside · The acoustic opening must line up with the cartridge.",
+        "caption": "Board underside · The acoustic opening must line up with the cartridge."
       },
       {
-        "src": "assets/fdp/mic-endpiece-schematic.webp",
-        "alt": "Microphone endpiece schematic preview",
-        "caption": "I²S MEMS microphone and harness connections."
+        "src": "assets/engineering/Temple_Controls.webp",
+        "alt": "Left arm · Ask and Record switches share a board with the indicator.",
+        "caption": "Left arm · Ask and Record switches share a board with the indicator."
       },
       {
-        "src": "assets/fdp/temple-controls-schematic.webp",
-        "alt": "Temple controls schematic preview",
-        "caption": "Ask and Record switches and capture LED."
-      },
-      {
-        "src": "assets/fdp/pi-interface-schematic.webp",
-        "alt": "Pi interface schematic preview",
-        "caption": "Off-head I²S and control interface."
+        "src": "assets/engineering/Pi_Interface.webp",
+        "alt": "Pi interface · The header carries the control and digital audio signals.",
+        "caption": "Pi interface · The header carries the control and digital audio signals."
       }
-    ]
+    ],
+    "artifactDate": true
   },
   {
     "id": 18,
     "date": "2026-11-30",
-    "title": "Review assembly, tether routing and the battery bay",
+    "title": "Tracing the tether from the glasses to the portable case",
     "type": "Packaging review",
-    "weekSummary": true,
     "tags": [
       "Mechanical",
       "Electrical"
@@ -695,8 +766,8 @@ const designLogs = [
     "membersPresent": [],
     "contributions": {},
     "objective": "Show where each component sits and how the wearable can be serviced once the electronics are installed.",
-    "workCompleted": "The Blender review shows the assembled frame, the electronics behind the inner covers, and the full path from the glasses to the Pi enclosure and laptop. The case study places a proposed removable battery beside the Pi and reserves access for Ethernet, bench power and charging. The November 30 power budget estimates 1.7–3.5 hours of runtime under two assumed load cases.",
-    "outcome": "The exploded view ties the modelled parts to the optical mount, microphone cartridge, controls, strain relief and enclosure clearances shown at the FDP.",
+    "workCompleted": "We traced the wiring from the two arms into one sleeved tether. A clamp at the case entry takes the pull off the connectors. The larger portable case adds a separate bay beside the Pi and leaves openings for Ethernet and bench power. The model reserves space for a battery but has no verified pack or converter fit.",
+    "outcome": "The case now has a separate battery compartment. The next fit check needs the internal height with the lid closed and the dimensions of the selected pack.",
     "challenges": "The battery bay is a packaging study. The pack’s output and the complete prototype’s actual power draw need measurement. The FDP uses a CAD 750 course-funding cap. The draft parts lists use earlier assumptions that need reconciliation with that cap.",
     "nextSteps": [
       {
@@ -730,42 +801,51 @@ const designLogs = [
     "evidence": [
       {
         "src": "assets/fdp/glasses-studio.webp",
-        "alt": "Assembled memory glasses in a Blender studio render",
-        "caption": "Assembled R03 presentation view."
-      },
-      {
-        "src": "assets/fdp/glasses-exploded.webp",
-        "alt": "Labelled exploded view of the frame and electronics",
-        "caption": "Service covers, optical mount, microphone stack and user controls."
-      },
-      {
-        "src": "assets/fdp/complete-wired-system.webp",
-        "alt": "Glasses linked to the off-head Pi enclosure and laptop",
-        "caption": "The cable routing and division of work across the complete system."
-      },
-      {
-        "src": "assets/fdp/r03-enclosure.webp",
-        "alt": "CAD view of the off-head Pi enclosure",
-        "caption": "Detailed enclosure CAD with reserved component space."
-      },
-      {
-        "src": "assets/fdp/system-wiring.webp",
-        "alt": "FDP system wiring overview",
-        "caption": "System wiring as presented at the FDP."
-      },
-      {
-        "src": "assets/fdp/fdp-power-budget.webp",
-        "alt": "FDP estimated subsystem loads and battery calculations",
-        "caption": "Calculated battery loads and portable runtime assumptions."
+        "alt": "Assembled R03 glasses and tether",
+        "caption": "The cable branches leave the two arms and join behind the wearer."
       }
-    ]
+    ],
+    "artifactDate": true,
+    "models": [
+      "case"
+    ],
+    "dataTable": {
+      "title": "Connections to preserve with the lid installed",
+      "headers": [
+        "Connection",
+        "Route",
+        "Assembly check"
+      ],
+      "rows": [
+        [
+          "Left arm",
+          "USB camera, I²S audio and controls",
+          "Clamp the tether without pinching the conductors."
+        ],
+        [
+          "Right arm",
+          "HDMI and display supply",
+          "Check the plug depth and flex bend."
+        ],
+        [
+          "Laptop",
+          "Ethernet to the Pi",
+          "Leave the plug latch accessible."
+        ],
+        [
+          "Power",
+          "Battery or bench supply",
+          "Allow room for the converter and cable exit."
+        ]
+      ],
+      "note": ""
+    }
   },
   {
     "id": 19,
     "date": "2026-11-30",
-    "title": "Use CAD checks to prioritize the first mechanical revisions",
+    "title": "What limits button travel and microphone alignment?",
     "type": "Mechanical evaluation",
-    "weekSummary": true,
     "tags": [
       "Mechanical",
       "Testing"
@@ -773,7 +853,7 @@ const designLogs = [
     "membersPresent": [],
     "contributions": {},
     "objective": "Check on-face mass, display placement and clearances against the design intent.",
-    "workCompleted": "The modelled structure, clear insert and soft parts sum to 54.5 g. The two bare PCBs bring the base estimate to 55.1 g, leaving 44.9 g under the 100 g target before downward tether load. A 0.10 N downward load reduces that to 34.7 g. The nominal 15 mm eye relief falls within the 12–18 mm supplier range. A 3 N Record press gives an estimated arm deflection of 0.006–0.009 mm. A separate motion check found up to 0.05 mm of flange intrusion into the inner cover. The simulated relief was clear at six sampled positions. The mic inlet and PCB hole had zero projected overlap at the 1.50 mm installed offset.",
+    "workCompleted": "We checked the arm under a 3 N press, then moved the Record cap through six positions in CAD. The arm bent by less than 0.01 mm in the beam model, but the flange intersected the cover at every sampled position. A local cut removed that overlap for Record. Comparing the cartridge axis with the PCB drill also exposed a 1.50 mm offset.",
     "outcome": "Keep the hollow arm, trial the cover relief, and shift the microphone inlet and gasket toward the PCB port. Bring residual offset within 0.25 mm for full projected overlap.",
     "challenges": "The arm calculation assumes a fixed root. Printed tolerance, joint play, gasket compression, cable support and the actual optical fit affect an assembled unit.",
     "nextSteps": [
@@ -804,34 +884,49 @@ const designLogs = [
         "href": "assets/fdp/mechanical-evaluation-results.json"
       },
       {
-        "title": "FDP mechanical design and evaluation",
-        "href": "assets/fdp/final-design-presentation.pdf#page=14"
+        "title": "Beam calculation · 161 cross-sections",
+        "href": "assets/engineering/beam-161-stations.json"
       }
     ],
-    "evidence": [
-      {
-        "src": "assets/fdp/wearability-fit.webp",
-        "alt": "FDP mass budget and right-eye fit range",
-        "caption": "On-face mass sensitivity and supplier eye-relief range."
-      },
-      {
-        "src": "assets/fdp/mic-inlet-sweep.webp",
-        "alt": "Projected microphone port overlap versus centre offset",
-        "caption": "Mic inlet and gasket shift restores the projected sound opening."
-      },
-      {
-        "src": "assets/fdp/record-cap-clearance.webp",
-        "alt": "Record button travel budget and cover clash",
-        "caption": "Record flange clearance check and trial relief."
-      }
-    ]
+    "evidence": [],
+    "artifactDate": true,
+    "dataTable": {
+      "title": "Mechanical screening calculations",
+      "headers": [
+        "Check",
+        "Model result",
+        "Design implication"
+      ],
+      "rows": [
+        [
+          "On-face mass",
+          "54.54 g of parts + 0.58 g of bare boards",
+          "44.88 g remains under 100 g before adding hardware and tether load."
+        ],
+        [
+          "Tether pull",
+          "0.10 N ≈ 10.20 g equivalent",
+          "34.68 g remains for uncounted hardware."
+        ],
+        [
+          "Arm bending",
+          "0.0061–0.0091 mm at 3 N",
+          "Check the cap and cover before stiffening the arm."
+        ],
+        [
+          "Mic opening",
+          "0% projected overlap at 1.50 mm",
+          "Keep residual offset at or below 0.25 mm for full exposure."
+        ]
+      ],
+      "note": "The bending model fixes the arm at the front joint and assumes an elastic modulus of 1.2–1.8 GPa. The mass and deflection are calculated estimates."
+    }
   },
   {
     "id": 20,
     "date": "2026-11-30",
-    "title": "FDP software pilot and MacBook capture bench",
+    "title": "Three-clip search pilot and live MacBook captions",
     "type": "Software proof of concept",
-    "weekSummary": true,
     "tags": [
       "Software",
       "Testing"
@@ -839,7 +934,7 @@ const designLogs = [
     "membersPresent": [],
     "contributions": {},
     "objective": "Check live capture and search as separate stages before integrating the frame.",
-    "workCompleted": "In the Colab pilot, Whisper Small.en supplied transcripts, BGE embedded search text, and FAISS Flat ranked clips. The correct clip ranked first for 10 of 10 questions with transcripts alone and with Qwen 4B captions, and 9 of 10 with Qwen 2B. With just three clips, top-three covers the entire archive. The separate live bench used the MacBook’s camera, microphone and Vosk receiver locally. Its screen recording showed 19.8 seconds of processed audio and 60 returned camera frames. The firmware design places timestamping and clip transfer on the Pi, and indexing and retrieval on the laptop.",
+    "workCompleted": "In the Colab pilot, Whisper Small.en supplied transcripts, BGE embedded search text, and FAISS Flat ranked clips. Because three results would return the full archive, we scored which clip came first. The separate live bench used the MacBook’s camera, microphone and Vosk receiver locally. Its screen recording showed 19.8 seconds of processed audio and 60 returned camera frames. The firmware design places timestamping and clip transfer on the Pi, and indexing and retrieval on the laptop. The two downloadable fixture logs used simulated inputs in separate runs.",
     "outcome": "The pilot supported an exact local search baseline and a follow-up visual-only test. The capture bench demonstrated simultaneous camera return and timestamped captions using MacBook inputs.",
     "challenges": "The pilots leave Pi throughput, visual retrieval gains and integrated question-to-answer latency open. Audio packet acknowledgment and speech-to-caption delay are different measurements.",
     "nextSteps": [
@@ -855,11 +950,7 @@ const designLogs = [
     "decisions": [],
     "resources": [
       {
-        "title": "Submitted Final Design Presentation",
-        "href": "assets/fdp/final-design-presentation.pdf"
-      },
-      {
-        "title": "MacBook live capture and transcription (silent video)",
+        "title": "MacBook capture and local Vosk captions · silent MP4",
         "href": "assets/fdp/macbook-live-captions.mp4"
       },
       {
@@ -871,43 +962,39 @@ const designLogs = [
         "href": "assets/fdp/mac-browser-fixture.json"
       }
     ],
-    "evidence": [
-      {
-        "src": "assets/fdp/software-pipeline.webp",
-        "alt": "Capture, indexing and question paths from the FDP",
-        "caption": "Software path designed for indexing and replay."
-      },
-      {
-        "src": "assets/fdp/firmware-flow.webp",
-        "alt": "Raspberry Pi firmware flow diagram",
-        "caption": "Designed capture, transfer, Ask and recovery states."
-      },
-      {
-        "src": "assets/fdp/software-pilot-overall.webp",
-        "alt": "Comparison of retrieval methods on the three-clip pilot",
-        "caption": "Measured retrieval on the small Colab archive."
-      },
-      {
-        "src": "assets/fdp/software-pilot-transcription.webp",
-        "alt": "FDP comparison of the two speech transcribers",
-        "caption": "Reference experiment for speech-based clip retrieval."
-      },
-      {
-        "src": "assets/fdp/software-pilot-search.webp",
-        "alt": "FDP comparisons for embedding and exact vector search",
-        "caption": "Search tradeoffs from the pilot and scaling experiment."
-      },
-      {
-        "src": "assets/fdp/macbook-fixture.webp",
-        "alt": "Browser results using simulated media and a MacBook receiver",
-        "caption": "MacBook protocol test with simulated camera and audio. The linked video uses the built-in camera and microphone."
-      }
-    ]
+    "evidence": [],
+    "artifactDate": true,
+    "dataTable": {
+      "title": "Pilot results across three recordings",
+      "headers": [
+        "Indexing method",
+        "Correct clip first",
+        "Indexing time per minute"
+      ],
+      "rows": [
+        [
+          "Whisper only",
+          "10 / 10",
+          "24.8 s"
+        ],
+        [
+          "Whisper + Qwen 2B",
+          "9 / 10",
+          "77.1 s"
+        ],
+        [
+          "Whisper + Qwen 4B",
+          "10 / 10",
+          "76.0 s"
+        ]
+      ],
+      "note": "Reported Colab timings. The ten prompts covered classes, winter plans and objects on a table. The test scored the clip ID. It did not score the answer or measure Pi performance."
+    }
   },
   {
     "id": 21,
     "date": "2026-12-07",
-    "title": "Define the hardware checks before printing the first article",
+    "title": "Checks before the first full print",
     "type": "First-build preparation",
     "weekSummary": true,
     "tags": [
@@ -918,18 +1005,13 @@ const designLogs = [
     "membersPresent": [],
     "contributions": {},
     "objective": "Turn the FDP findings into a short list of checks on the frame and enclosure.",
-    "workCompleted": "The first-article checklist starts with the corrected microphone port and Record cover relief. It then calls for a dry fit of the vendor optic and flex, repeatable button operation, acoustic comparison with the cartridge open and closed, cable restraint and a supported-tether weigh-in. The battery and thermal checks use the complete load case once the hardware is assembled.",
-    "outcome": "The first build has criteria for the packaging changes and a practical order for checking them before a full demo.",
+    "workCompleted": "The first build needs a clear path from the microphone inlet to the board drill, free travel at both buttons and space for the battery and converter under the lid. The checklist includes an optical fit check, a tether pull check and a weigh-in with the cable supported as worn. We also checked whether the largest expense, the display, could bring the project under the course limit if borrowed.",
+    "outcome": "Borrowing the display alone leaves a CAD 223.28 gap. Confirm the remaining savings and test the revised parts before ordering a full assembly.",
     "challenges": "The check sequence is ready to use once components and revised parts are available. Updated parts cost and actual load measurements remain open.",
     "nextSteps": [
-      {
-        "task": "Prepare the two CAD revisions and confirm the vendor hardware envelopes.",
-        "owner": ""
-      },
-      {
-        "task": "Complete the first-article checks before closing both service covers.",
-        "owner": ""
-      }
+      "Check the revised parts on a small test print.",
+      "Compare bare and enclosed microphone recordings at the same gain.",
+      "Confirm the display loan and price the revised case."
     ],
     "decisions": [],
     "resources": [
@@ -938,27 +1020,63 @@ const designLogs = [
         "href": "assets/fdp/first-article-test-matrix.csv"
       },
       {
-        "title": "FDP evidence and verification summary",
-        "href": "assets/fdp/final-design-presentation.pdf#page=13"
+        "title": "December 4 cost breakdown and funding options · CSV",
+        "href": "assets/engineering/cost-baseline.csv"
       }
     ],
     "evidence": [
       {
-        "src": "assets/fdp/fdp-specifications.webp",
-        "alt": "FDP objectives, constraints and criteria table",
-        "caption": "Submitted specifications for the integrated prototype."
+        "src": "assets/engineering/D-03.webp",
+        "alt": "D-03 · The hollow left arm routes the camera flex and control harness.",
+        "caption": "D-03 · The hollow left arm routes the camera flex and control harness."
       },
       {
-        "src": "assets/fdp/fdp-verification-summary.webp",
-        "alt": "FDP table comparing specifications and evidence status",
-        "caption": "FDP targets and evidence used to organize first-article checks."
+        "src": "assets/engineering/D-06.webp",
+        "alt": "D-06 · The right cover must close without loading the display board or plug.",
+        "caption": "D-06 · The right cover must close without loading the display board or plug."
+      },
+      {
+        "src": "assets/engineering/D-05.webp",
+        "alt": "D-05 · Check that the guard protects Record without restricting cap travel.",
+        "caption": "D-05 · Check that the guard protects Record without restricting cap travel."
+      },
+      {
+        "src": "assets/engineering/D-08.webp",
+        "alt": "D-08 · Check connector access and cable clearance with the lid installed.",
+        "caption": "D-08 · Check connector access and cable clearance with the lid installed."
       }
-    ]
+    ],
+    "dataTable": {
+      "title": "Cost check against the CAD 750 limit",
+      "headers": [
+        "December 4 estimate",
+        "Course outlay",
+        "Difference from cap"
+      ],
+      "rows": [
+        [
+          "Parts, shipping and HST",
+          "CAD 1,967.44",
+          "1,217.44 over"
+        ],
+        [
+          "With a funded display",
+          "CAD 973.28",
+          "223.28 over"
+        ],
+        [
+          "With all proposed loans and substitutions",
+          "CAD 705.95",
+          "44.05 under"
+        ]
+      ],
+      "note": "Only the first row is the baseline. The other scenarios need confirmed funding, available stock and revised quotes. The reduced-memory Pi still needs a capture test."
+    }
   },
   {
     "id": 22,
     "date": "2026-12-07",
-    "title": "Sequence the Pi bench test, integrated validation and symposium demo",
+    "title": "From a Pi bench test to a live demonstration",
     "type": "Integration planning",
     "weekSummary": true,
     "tags": [
@@ -968,7 +1086,7 @@ const designLogs = [
     "membersPresent": [],
     "contributions": {},
     "objective": "Define what each test needs to establish on the way to the integrated demo.",
-    "workCompleted": "The plan starts by repeating the live-capture run with the receiver on the Pi. Next, the wearable camera, microphone, Record button and LED replace the bench inputs so the team can verify capture and replay from the actual frame. Integrated validation uses a two-hour archive with 50 answerable and 20 absent-evidence questions. The planned measures are at least 80% top-three retrieval, response time at or below 10 seconds for 95% of queries, and an auditable source link for each supported answer.",
+    "workCompleted": "The Pi bench will repeat the local caption run with the same input stream. The next build will replace the laptop inputs with the frame camera, microphone, Record button and indicator. On the integrated system, at least 40 of 50 answerable questions must return the labelled event in the top three, and at least 95% must show a supported result with playable evidence within 10 seconds. All 20 unsupported questions should produce a no-match response.",
     "outcome": "The symposium scenario has a clear endpoint. Ask a spoken question, show the answer and play the linked source clip.",
     "challenges": "The three-clip pilot informs model choices. Pi performance and the complete response path still need separate runs on the integrated system.",
     "nextSteps": [
@@ -984,21 +1102,431 @@ const designLogs = [
     "decisions": [],
     "resources": [
       {
-        "title": "Final Design Presentation and next-term plan",
-        "href": "assets/fdp/final-design-presentation.pdf#page=29"
-      },
-      {
         "title": "First-article and integration test matrix",
         "href": "assets/fdp/first-article-test-matrix.csv"
       }
     ],
+    "evidence": [],
+    "dataTable": {
+      "title": "Integration plan",
+      "headers": [
+        "Stage",
+        "Inputs",
+        "Release condition"
+      ],
+      "rows": [
+        [
+          "Pi bench",
+          "Known audio and camera stream",
+          "Measure caption delay, frame loss and queue growth."
+        ],
+        [
+          "Wearable",
+          "Frame camera, microphone and controls",
+          "Verify the recording light, switch return and synchronized playback."
+        ],
+        [
+          "Integrated test",
+          "Two hours of consented recordings",
+          "Score 50 answerable and 20 absent-evidence questions."
+        ],
+        [
+          "Demo",
+          "A fresh recording and spoken question",
+          "Show a supported excerpt and replay its source."
+        ]
+      ],
+      "note": ""
+    }
+  },
+  {
+    "id": 23,
+    "title": "The microphone shift also needs a frame cut",
+    "type": "CAD revision",
+    "tags": [
+      "Mechanical",
+      "Electrical",
+      "Testing"
+    ],
+    "membersPresent": [],
+    "contributions": {},
+    "objective": "Can the cartridge and both buttons fit without cutting into adjacent parts?",
+    "workCompleted": "The PCB drill sits at Y = 15.50 mm in the installed board, while the original inlet sits at 14.00 mm. Moving the cartridge and gasket by 1.50 mm exposed a second clash with the frame. A trial pocket in M01T cleared the relocated parts. On the left arm, the first cover cut cleared Record but left Ask obstructed.",
+    "outcome": "The M13B trial uses two recesses. Both caps cleared the cover by 0.068 mm at the six nominal positions. That small gap warrants a lateral shift test.",
+    "challenges": "The CAD check assumes ideal parts. The gasket compression, printed wall thickness and switch return still need measurement.",
+    "nextSteps": [
+      "Inspect the gasket seat and bore on a test print.",
+      "Sweep the full button stroke with an imposed lateral offset."
+    ],
+    "resources": [
+      {
+        "title": "Inlet, frame and cover trials · STEP and checks",
+        "href": "assets/engineering/mic-and-controls.zip"
+      }
+    ],
     "evidence": [
       {
-        "src": "assets/fdp/fdp-next-steps.webp",
-        "alt": "Submitted slide showing Jan–Feb, March and symposium milestones",
-        "caption": "The schedule presented at the FDP."
+        "src": "assets/engineering/D-01.webp",
+        "alt": "D-01 · Exploded R03 assembly before the microphone and button revisions.",
+        "caption": "D-01 · Exploded R03 assembly before the microphone and button revisions."
+      },
+      {
+        "src": "assets/engineering/D-02.webp",
+        "alt": "D-02 · Front frame and optical carrier. The trial cut is in the left endpiece.",
+        "caption": "D-02 · Front frame and optical carrier. The trial cut is in the left endpiece."
+      },
+      {
+        "src": "assets/engineering/D-07.webp",
+        "alt": "D-07 · Cartridge, gasket, board and cap after the inlet shift.",
+        "caption": "D-07 · Cartridge, gasket, board and cap after the inlet shift."
+      },
+      {
+        "src": "assets/engineering/D-04.webp",
+        "alt": "D-04 · The first trial relieved only the Record flange.",
+        "caption": "D-04 · The first trial relieved only the Record flange."
       }
-    ]
+    ],
+    "decisions": [],
+    "artifactDate": true,
+    "date": "2026-12-07"
+  },
+  {
+    "id": 24,
+    "title": "The selected battery is 5.57 mm too thick",
+    "type": "Enclosure and power review",
+    "tags": [
+      "Mechanical",
+      "Electrical",
+      "Testing"
+    ],
+    "membersPresent": [],
+    "contributions": {},
+    "objective": "Will the selected power bank fit under the lid and supply an hour of recording?",
+    "workCompleted": "The case floor is at 2.60 mm and the underside of the lid is at 33.10 mm. The resulting 30.50 mm opening is smaller than the thinnest dimension of the Anker A1638, 36.07 mm. This comparison excludes the strap, converter, cable bends and print tolerances.",
+    "outcome": "Compare a thinner pack with a deeper case before placing the order. The electrical estimate allows an hour of recording in either load case, but the existing bay cannot accept the selected pack.",
+    "challenges": "A 10 Ah rating at 3.7 V gives 37 Wh. Assuming 80% pack efficiency and 90% conversion efficiency leaves 26.64 Wh. The laptop uses its own supply.",
+    "nextSteps": [
+      "Check the 15 V input and converter output under simultaneous camera and display load.",
+      "Measure case and skin-contact temperatures during a 60-minute recording."
+    ],
+    "resources": [
+      {
+        "title": "Portable enclosure · STEP",
+        "href": "assets/fdp/portable-case-study.step"
+      },
+      {
+        "title": "Anker A1638 · supplier dimensions",
+        "href": "https://www.anker.com/ca/products/a1638-10k-power-bank-45w"
+      },
+      {
+        "title": "Original parts list · CSV",
+        "href": "assets/fdp/r03-system-bom.csv"
+      }
+    ],
+    "evidence": [
+      {
+        "src": "assets/engineering/D-08.webp",
+        "alt": "Lid and base of the portable case. Pack and converter omitted.",
+        "caption": "Lid and base of the portable case. Pack and converter omitted."
+      },
+      {
+        "src": "assets/engineering/battery-fit.png",
+        "alt": "The minimum pack thickness exceeds the closed bay by 5.57 mm.",
+        "caption": "The minimum pack thickness exceeds the closed bay by 5.57 mm."
+      }
+    ],
+    "decisions": [],
+    "artifactDate": true,
+    "date": "2026-12-08",
+    "models": [
+      "case"
+    ],
+    "dataTable": {
+      "title": "Runtime from 26.64 Wh of usable energy",
+      "headers": [
+        "Assumed load",
+        "Power",
+        "Estimated runtime"
+      ],
+      "rows": [
+        [
+          "Working",
+          "8.46 W",
+          "189 min"
+        ],
+        [
+          "Higher load",
+          "17.02 W",
+          "94 min"
+        ]
+      ],
+      "note": "Runtime equals usable watt-hours divided by load in watts. Both cases require a discharge test."
+    }
+  },
+  {
+    "id": 25,
+    "title": "A full-stroke check changes the cover design",
+    "type": "Tolerance study",
+    "tags": [
+      "Mechanical",
+      "Testing"
+    ],
+    "membersPresent": [],
+    "contributions": {},
+    "objective": "How far can the buttons move sideways before they catch?",
+    "workCompleted": "We swept both plungers through 0.39 mm of travel. The two rectangular recesses cleared at nominal alignment but interfered at a 0.10 mm shift toward the cover. Two circular recesses with 3.30 mm radii retained 0.150 mm of cover clearance at the same shift.",
+    "outcome": "With M13C, the arm shell becomes the tighter limit at 0.090 mm. Check the shell and the cover together on the first print.",
+    "challenges": "The shifts are sensitivity cases. We have no measured print distribution or switch side play.",
+    "nextSteps": [
+      "Measure both buttons with the cover fastened.",
+      "Check wall thickness, electrical closure and release after repeated presses."
+    ],
+    "resources": [
+      {
+        "title": "M13C and earlier covers · STEP, script and results",
+        "href": "assets/engineering/control-sweep.zip"
+      },
+      {
+        "title": "Clearance by part and offset · JSON",
+        "href": "assets/engineering/clearance.json"
+      }
+    ],
+    "evidence": [
+      {
+        "src": "assets/engineering/04-clearance.png",
+        "alt": "Minimum clearance across the full stroke. A zero value indicates contact or interference.",
+        "caption": "Minimum clearance across the full stroke. A zero value indicates contact or interference."
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "Trial circular reliefs at both buttons.",
+        "alternatives": [
+          "Record-only cut",
+          "Two rectangular recesses",
+          "Two circular recesses"
+        ],
+        "rationale": "Only the circular trial retained cover clearance at a 0.10 mm lateral shift.",
+        "tradeoffs": "Larger cuts reduce the remaining wall thickness.",
+        "outcome": "Check M13C on a print before release."
+      }
+    ],
+    "artifactDate": true,
+    "date": "2026-12-08"
+  },
+  {
+    "id": 26,
+    "title": "Reconciling the wiring diagram with the board files",
+    "type": "Electrical cross-check",
+    "tags": [
+      "Electrical",
+      "Testing"
+    ],
+    "membersPresent": [],
+    "contributions": {},
+    "objective": "Which Pi pins actually receive the two button signals?",
+    "workCompleted": "The board checks passed individually, but the original system drawing swapped Ask and Record. Tracing each signal through the fabrication netlists showed that the four-conductor harness reverses the pin order. The microphone harness keeps matching pad numbers. The board drill established the microphone inlet centre for the frame model.",
+    "outcome": "Use physical pin 11 for Ask, 13 for Record and 15 for the indicator. The proposed GPIO mapping now matches the board files.",
+    "challenges": "Board design checks cannot detect a mismatch in a separate system diagram. The physical harness is still untested.",
+    "nextSteps": [
+      "Check continuity before applying power.",
+      "Press each button independently and confirm its GPIO event."
+    ],
+    "resources": [
+      {
+        "title": "Board schematics and fabrication netlists · ZIP",
+        "href": "assets/engineering/board-checks.zip"
+      }
+    ],
+    "evidence": [
+      {
+        "src": "assets/engineering/07-interface.png",
+        "alt": "The Pi connects the capture devices to the laptop. HDMI carries video back to the display driver.",
+        "caption": "The Pi connects the capture devices to the laptop. HDMI carries video back to the display driver."
+      },
+      {
+        "src": "assets/engineering/mic-alignment.png",
+        "alt": "The board drill also sets the mechanical datum for the microphone inlet.",
+        "caption": "The board drill also sets the mechanical datum for the microphone inlet."
+      }
+    ],
+    "decisions": [],
+    "artifactDate": true,
+    "date": "2026-12-08",
+    "dataTable": {
+      "title": "Control harness continuity map",
+      "headers": [
+        "Function",
+        "Temple to interface",
+        "Header pin and GPIO"
+      ],
+      "rows": [
+        [
+          "Ask",
+          "J1.1 → J2.4",
+          "11 · GPIO17"
+        ],
+        [
+          "Record",
+          "J1.2 → J2.3",
+          "13 · GPIO27"
+        ],
+        [
+          "Indicator",
+          "J1.3 → J2.2",
+          "15 · GPIO22"
+        ],
+        [
+          "Ground",
+          "J1.4 → J2.1",
+          "Common ground"
+        ]
+      ],
+      "note": ""
+    }
+  },
+  {
+    "id": 27,
+    "title": "When a good search result cannot answer the question",
+    "type": "Retrieval experiment",
+    "tags": [
+      "Software",
+      "Testing"
+    ],
+    "membersPresent": [],
+    "contributions": {},
+    "objective": "Can retrieval handle paraphrases and reject questions about missing details?",
+    "workCompleted": "We searched the same 24 synthetic passages with BGE and FAISS, then with SQLite keyword search. Both put the correct passage in the top three for all 24 direct questions. For reworded questions, semantic search found 23 of 24 and keyword search found 10. The semantic search missed a tripod described as a “photography stand”.",
+    "outcome": "A similarity threshold of about 0.689 kept only 13 of 24 answerable test prompts and admitted one of six absent cases. A passage gave a street address but lacked the requested postal code. We need to check the specific detail before showing an excerpt.",
+    "challenges": "The 12 topic pairs were split between calibration and test questions. The prompts share a document collection. These results measure text retrieval only.",
+    "nextSteps": [
+      "Freeze the scoring rules before testing recorded questions.",
+      "Exclude the wearer’s own question from indexed speech and audit the supporting interval."
+    ],
+    "resources": [
+      {
+        "title": "Passages and keyword rankings · JSON",
+        "href": "assets/engineering/retrieval.json"
+      },
+      {
+        "title": "Semantic rankings and timings · JSON",
+        "href": "assets/engineering/semantic.json"
+      },
+      {
+        "title": "Threshold and deletion checks · JSON",
+        "href": "assets/engineering/verification.json"
+      },
+      {
+        "title": "Software experiments, saved vectors and scripts · ZIP",
+        "href": "assets/engineering/local-experiments.zip"
+      }
+    ],
+    "evidence": [
+      {
+        "src": "assets/engineering/01-retrieval.png",
+        "alt": "The largest difference appears when the question uses different words from the source.",
+        "caption": "The largest difference appears when the question uses different words from the source."
+      },
+      {
+        "src": "assets/engineering/02-threshold.png",
+        "alt": "The two score ranges overlap. The dotted line is the cutoff chosen on the calibration topics.",
+        "caption": "The two score ranges overlap. The dotted line is the cutoff chosen on the calibration topics."
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "Check that the source contains the requested detail.",
+        "alternatives": [
+          "Accept the best match",
+          "Apply a similarity threshold",
+          "Check the supporting excerpt"
+        ],
+        "rationale": "The postal-code question passed the threshold without a recorded postal code.",
+        "tradeoffs": "The extra check must be timed and tested for false declines.",
+        "outcome": "Keep rank and answer support as separate acceptance measures."
+      }
+    ],
+    "artifactDate": true,
+    "date": "2026-12-08"
+  },
+  {
+    "id": 28,
+    "title": "Can indexing keep up with recording?",
+    "type": "Queue simulation and retention tests",
+    "tags": [
+      "Software",
+      "Testing"
+    ],
+    "membersPresent": [],
+    "contributions": {},
+    "objective": "If visual indexing falls behind, how long must the Pi keep a copy?",
+    "workCompleted": "We simulated 3,600 two-second segments over two hours. At the reported speech-only rate of 24.8 seconds per minute of footage, just the final segment remained at capture stop. At 76.0 seconds per minute with visual indexing, 759 segments remained and the queue took another 32 minutes and 2 seconds to clear.",
+    "outcome": "With a separate 0.20-second storage step, the Pi held one segment and the laptop had 758 still awaiting completion. We plan to acknowledge each verified, saved clip and report the latest searchable time separately.",
+    "challenges": "These constant-rate simulations use pilot inputs. Actual network outages, processing bursts and Pi storage performance need hardware tests.",
+    "nextSteps": [
+      "Measure upload, storage and search availability separately on the Pi and laptop.",
+      "Repeat the expiry test across both devices at the real seven-day boundary."
+    ],
+    "resources": [
+      {
+        "title": "Simulated queue traces · JSON",
+        "href": "assets/engineering/queue.json"
+      },
+      {
+        "title": "Separate storage and indexing · JSON",
+        "href": "assets/engineering/decoupled.json"
+      },
+      {
+        "title": "Expiry test assertions · JSON",
+        "href": "assets/engineering/expiry.json"
+      },
+      {
+        "title": "Test scripts and saved results · ZIP",
+        "href": "assets/engineering/local-experiments.zip"
+      }
+    ],
+    "evidence": [
+      {
+        "src": "assets/engineering/03-backlog.png",
+        "alt": "Unfinished two-second segments over a two-hour recording. The final arrival is included.",
+        "caption": "Unfinished two-second segments over a two-hour recording. The final arrival is included."
+      }
+    ],
+    "decisions": [
+      {
+        "decision": "Acknowledge a saved clip before indexing finishes.",
+        "alternatives": [
+          "Wait for indexing",
+          "Acknowledge durable storage"
+        ],
+        "rationale": "The slower visual pass would keep hundreds of clips on the Pi after transfer.",
+        "tradeoffs": "A saved recording may still be waiting for search indexing.",
+        "outcome": "Prioritize speech and track when each recording becomes searchable."
+      }
+    ],
+    "artifactDate": true,
+    "date": "2026-12-08",
+    "dataTable": {
+      "title": "Separate local retention checks",
+      "headers": [
+        "Test",
+        "Method",
+        "Observed result"
+      ],
+      "rows": [
+        [
+          "Expiry and retries",
+          "Temporary files, SQLite and an accelerated clock",
+          "12 checks passed, including recovery after interrupted cleanup."
+        ],
+        [
+          "Vector deletion",
+          "Remove 12 of 24 FAISS entries and reload the index",
+          "No expired IDs remained. All 12 retained vectors still matched themselves."
+        ]
+      ],
+      "note": "Both checks used synthetic records. Seven-day deletion across the assembled system remains unverified."
+    }
   },
 ];
 
@@ -1007,12 +1535,42 @@ const designLogs = [
 // Keep targets aligned with actual plans. Add dates when confirmed.
 // ============================================================
 const milestones = [
-  { title: "Idea generation", status: "complete", target: "Sep 18–19, 2026", logId: 2 },
-  { title: "Three-concept shortlist", status: "complete", target: "Sep 20, 2026", logId: 3 },
-  { title: "Initial faculty feedback", status: "complete", target: "Sep 21, 2026", logId: 4 },
-  { title: "Provisional AR-glasses selection", status: "complete", target: "Sep 24, 2026", logId: 5 },
-  { title: "Design problem proposal", status: "complete", target: "Sep 28, 2026", logId: 6 },
-  { title: "Preliminary design presentation", status: "complete", target: "October 2026", logId: 9 },
+  {
+    "title": "Idea generation",
+    "status": "complete",
+    "target": "Sep 18–19, 2026",
+    "logId": 2
+  },
+  {
+    "title": "Three-concept shortlist",
+    "status": "complete",
+    "target": "Sep 20, 2026",
+    "logId": 3
+  },
+  {
+    "title": "Initial faculty feedback",
+    "status": "complete",
+    "target": "Sep 21, 2026",
+    "logId": 4
+  },
+  {
+    "title": "Provisional AR-glasses selection",
+    "status": "complete",
+    "target": "Sep 24, 2026",
+    "logId": 5
+  },
+  {
+    "title": "Design problem proposal",
+    "status": "complete",
+    "target": "Sep 28, 2026",
+    "logId": 6
+  },
+  {
+    "title": "Preliminary design presentation",
+    "status": "complete",
+    "target": "October 2026",
+    "logId": 9
+  },
   {
     "title": "Detailed design and preliminary CAD",
     "status": "complete",
@@ -1032,21 +1590,27 @@ const milestones = [
     "logId": 20
   },
   {
-    "title": "First-article preparation",
+    "title": "Retrieval and storage experiments",
+    "status": "complete",
+    "target": "December 8, 2026",
+    "logId": 28
+  },
+  {
+    "title": "First prototype fit and design checks",
     "status": "current",
     "target": "December 2026",
-    "logId": 21
+    "logId": 25
   },
   {
     "title": "Pi bench and wearable bring-up",
     "status": "upcoming",
-    "target": "January–February",
+    "target": "January–February 2027",
     "logId": 22
   },
   {
     "title": "Integrated prototype verification",
     "status": "upcoming",
-    "target": "March",
+    "target": "March 2027",
     "logId": 22
   },
   {
@@ -1058,20 +1622,65 @@ const milestones = [
 ];
 
 const documents = [
-  { title: "AR glasses design problem proposal", type: "Proposal", note: "September 28 faculty discussion draft · related to Log #05", href: "assets/ar-episodic-memory-glasses-proposal-2026-09-28.pdf" },
-  { title: "Concept discussion brief", type: "Presentation brief", note: "Three concepts presented to the professor on September 21", href: "assets/mte481-concept-discussion-brief.pdf" },
-  { title: "Initial project ideas", type: "Idea list", note: "Broad list considered during September 18–20", href: "assets/mte481-project-ideas.pdf" },
   {
-    "title": "Submitted Final Design Presentation",
-    "type": "Presentation",
-    "note": "November 30 deck with the detailed design, evaluation and next-term plan.",
-    "href": "assets/fdp/final-design-presentation.pdf"
+    "title": "Search and retention tests",
+    "type": "Scripts and results",
+    "note": "Synthetic sources, prompts, saved embeddings, rankings and queue traces.",
+    "href": "assets/engineering/local-experiments.zip"
   },
   {
-    "title": "Preliminary Design Presentation",
-    "type": "Presentation",
-    "note": "Problem definition, scope, architecture alternatives and original evaluation plan.",
-    "href": "assets/fdp/preliminary-design-presentation.pdf"
+    "title": "Button travel study",
+    "type": "STEP and Python",
+    "note": "Compare the original cover with three relief designs over the full stroke.",
+    "href": "assets/engineering/control-sweep.zip"
+  },
+  {
+    "title": "Microphone and frame trials",
+    "type": "Trial models",
+    "note": "Check the revised inlet, frame pocket, gasket and board position.",
+    "href": "assets/engineering/mic-and-controls.zip"
+  },
+  {
+    "title": "Board release checks",
+    "type": "KiCad records",
+    "note": "Fabrication netlists, schematics, parts and checks for all three boards.",
+    "href": "assets/engineering/board-checks.zip"
+  },
+  {
+    "title": "Portable enclosure",
+    "type": "STEP",
+    "note": "The larger case with its vented lid and separate battery compartment.",
+    "href": "assets/fdp/portable-case-study.step"
+  },
+  {
+    "title": "System parts and interfaces",
+    "type": "CSV",
+    "note": "R03 component choices and interface requirements.",
+    "href": "assets/fdp/r03-system-bom.csv"
+  },
+  {
+    "title": "December cost baseline",
+    "type": "CSV",
+    "note": "December 4 supplier pricing, estimated shipping and conditional savings.",
+    "href": "assets/engineering/cost-baseline.csv"
+  },
+  {
+    "title": "AR glasses design problem proposal",
+    "type": "Proposal",
+    "note": "September 28 proposal and prototype scope · Log #06",
+    "href": "assets/ar-episodic-memory-glasses-proposal-2026-09-28.pdf"
+  },
+  {
+    "title": "Concept discussion brief",
+    "type": "Presentation brief",
+    "note": "Three concepts presented to the professor on September 21",
+    "href": "assets/mte481-concept-discussion-brief.pdf"
+  },
+  {
+    "title": "Initial project ideas",
+    "type": "Idea list",
+    "note": "Broad list considered during September 18–20",
+    "href": "assets/mte481-project-ideas.pdf"
   },
   {
     "title": "R01–R02 frame models",
@@ -1151,6 +1760,18 @@ const documents = [
     "note": "Hardware, software and integration acceptance checks for the next build.",
     "href": "assets/fdp/first-article-test-matrix.csv"
   },
+  {
+    "title": "Submitted Final Design Presentation",
+    "type": "Presentation",
+    "note": "November 30 deck with the detailed design, evaluation and next-term plan.",
+    "href": "assets/fdp/final-design-presentation.pdf"
+  },
+  {
+    "title": "Preliminary Design Presentation",
+    "type": "Presentation",
+    "note": "Problem definition, scope, architecture alternatives and original evaluation plan.",
+    "href": "assets/fdp/preliminary-design-presentation.pdf"
+  },
 ];
 
 const categoryOptions = ["All", "Meetings", "Research", "Mechanical", "Electrical", "Software", "Testing", "Design Decisions"];
@@ -1186,8 +1807,8 @@ function validateLogs(logs) {
     if (!log.objective?.trim()) warn("has no objective.");
     if (!log.workCompleted?.trim()) warn("has no work completed.");
     else if (log.workCompleted.trim().split(/\s+/).length < 25) warn("has a very brief work-completed summary; add specific engineering progress.");
-    if (!usesWeekDate(log) && (!Array.isArray(log.membersPresent) || !log.membersPresent.length)) warn("has no members present.");
-    if (!usesWeekDate(log) && (!log.contributions || !Object.keys(log.contributions).length)) warn("has no individual contributions listed.");
+    if (!usesWeekDate(log) && !log.artifactDate && (!Array.isArray(log.membersPresent) || !log.membersPresent.length)) warn("has no members present.");
+    if (!usesWeekDate(log) && !log.artifactDate && (!log.contributions || !Object.keys(log.contributions).length)) warn("has no individual contributions listed.");
     for (const member of log.membersPresent || []) {
       if (!knownMembers.has(member)) warn(`lists ${member} but that person is missing from teamMembers.`);
       if (!Array.isArray(log.contributions?.[member]) || !log.contributions[member].some(item => item?.trim())) warn(`has no individual contribution for ${member}.`);
@@ -1261,23 +1882,35 @@ function renderAttachments(resources) {
   return `<div class="log-attachments"><h4>Attachments</h4><ul>${resources.map(item => `<li><a href="${escapeHtml(item.href)}" target="_blank" rel="noopener">${escapeHtml(item.title)} <span aria-hidden="true">↗</span></a></li>`).join("")}</ul></div>`;
 }
 
+function renderData(t) {
+  if (!t) return "";
+  return `<div class="log-data"><table><caption>${escapeHtml(t.title)}</caption><thead><tr>${t.headers.map(h=>`<th scope="col">${escapeHtml(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(([name,...cells])=>`<tr><th scope="row">${escapeHtml(name)}</th>${cells.map(v=>`<td>${escapeHtml(v)}</td>`).join("")}</tr>`).join("")}</tbody></table>${t.note ? `<small>${escapeHtml(t.note)}</small>` : ""}</div>`;
+}
+
+function renderModelLinks(keys) {
+  if (!keys?.length) return "";
+  return `<div class="record-links">${keys.map(k=>`<a href="#models" data-model-link="${escapeHtml(k)}">Explore ${k==="case"?"enclosure":escapeHtml(k)} in 3D ↗</a>`).join("")}</div>`;
+}
+
 function renderLog(log) {
   const contributors = Object.entries(log.contributions || {}).filter(([, items]) => items?.length).map(([member, items]) => renderContribution(member, items)).join("");
   const nextSteps = (log.nextSteps || []).map(step => typeof step === "string" ? { task: step, owner: "" } : step);
-  const context = log.weekSummary ? "" : `<span aria-hidden="true">·</span><span>${log.retrospective ? "Retrospective summary" : `${log.membersPresent.length} members present`}</span>`;
-  const sessionDetails = log.weekSummary ? "" : `<div class="session-detail"><div><span class="field-label">SESSION TYPE</span><p>${escapeHtml(log.type)}</p></div><div><span class="field-label">MEMBERS PRESENT</span><p>${escapeHtml(log.membersPresent.join(", ") || "Not recorded")}</p></div></div>`;
+  const context = (log.weekSummary || log.artifactDate) ? "" : `<span aria-hidden="true">·</span><span>${log.retrospective ? "Weekly summary" : `${log.membersPresent.length} members present`}</span>`;
+  const sessionDetails = (usesWeekDate(log) || log.artifactDate) ? "" : `<div class="session-detail"><div><span class="field-label">SESSION TYPE</span><p>${escapeHtml(log.type)}</p></div><div><span class="field-label">MEMBERS PRESENT</span><p>${escapeHtml(log.membersPresent.join(", ") || "Not recorded")}</p></div></div>`;
   return `<article class="log-card" id="log-${log.id}" aria-labelledby="log-title-${log.id}">
     <div class="log-card-top"><span class="log-number">LOG #${String(log.id).padStart(2, "0")}</span><time datetime="${escapeHtml(log.date)}">${usesWeekDate(log) ? "Week of " : ""}${escapeHtml(formatDate(log.date))}</time></div>
     <h3 id="log-title-${log.id}">${escapeHtml(log.title)}</h3>
     <div class="tag-row">${(log.tags || []).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}</div>
     <div class="log-context"><span>${escapeHtml(log.type)}</span>${context}</div>
     <div class="log-body-grid"><div><h4>Objective</h4><p>${escapeHtml(log.objective)}</p></div><div><h4>Work completed</h4><p>${escapeHtml(log.workCompleted)}</p></div></div>
-    ${usesWeekDate(log) && !contributors ? "" : `<div class="contribution-section"><div class="subsection-heading"><h4>Individual contributions</h4><span>${Object.keys(log.contributions || {}).length} contributors</span></div><div class="contribution-grid">${contributors}</div></div>`}
+    ${(usesWeekDate(log) || log.artifactDate) && !contributors ? "" : `<div class="contribution-section"><div class="subsection-heading"><h4>Individual contributions</h4><span>${Object.keys(log.contributions || {}).length} contributors</span></div><div class="contribution-grid">${contributors}</div></div>`}
     ${log.decisions?.length ? `<div class="decision-summary"><span class="decision-symbol" aria-hidden="true">◆</span><div><span class="field-label">ENGINEERING DECISION</span><p>${escapeHtml(log.decisions[0].decision)}</p></div></div>` : ""}
     <div class="result-grid"><div class="outcome-block"><h4>What changed</h4><p>${escapeHtml(log.outcome)}</p></div><div class="next-block"><h4>Next steps</h4><ul>${nextSteps.map(step => `<li><span class="step-arrow" aria-hidden="true">→</span><span>${escapeHtml(step.task)}${step.owner ? `<small>Owner: ${escapeHtml(step.owner)}</small>` : ""}</span></li>`).join("")}</ul></div></div>
-    ${log.weekSummary && log.evidence?.length ? `<section class="log-figures" aria-label="Evidence and artifacts">${renderEvidence(log.evidence)}</section>` : ""}
+    ${(log.weekSummary || log.artifactDate) && log.evidence?.length ? `<section class="log-figures" aria-label="Evidence and artifacts">${renderEvidence(log.evidence)}</section>` : ""}
+    ${renderData(log.dataTable)}
+    ${renderModelLinks(log.models)}
     ${renderAttachments(log.resources)}
-    <details class="record-details"><summary>${log.weekSummary ? "Design details" : "Full session record"} <span aria-hidden="true">+</span></summary><div class="detail-content">${sessionDetails}${log.decisions?.length ? `<section><h4>Decision reasoning</h4>${log.decisions.map(renderDecision).join("")}</section>` : ""}<section><h4>${log.weekSummary ? "Open questions" : "Challenges encountered"}</h4><p>${escapeHtml(log.challenges || "No challenges recorded.")}</p></section>${log.weekSummary ? "" : `<section><h4>Evidence & artifacts</h4>${renderEvidence(log.evidence)}</section>`}</div></details>
+    <details class="record-details"><summary>${(log.weekSummary || log.artifactDate) ? "Design details" : "Full session record"} <span aria-hidden="true">+</span></summary><div class="detail-content">${sessionDetails}${log.decisions?.length ? `<section><h4>Decision reasoning</h4>${log.decisions.map(renderDecision).join("")}</section>` : ""}<section><h4>${(log.weekSummary || log.artifactDate) ? "Open questions" : "Challenges encountered"}</h4><p>${escapeHtml(log.challenges || "No challenges recorded.")}</p></section>${(log.weekSummary || log.artifactDate) ? "" : `<section><h4>Evidence & artifacts</h4>${renderEvidence(log.evidence)}</section>`}</div></details>
   </article>`;
 }
 
@@ -1303,7 +1936,7 @@ function renderTeam() {
 
 function renderDecisions() {
   const decisions = sortedLogs.flatMap(log => (log.decisions || []).map(decision => ({ log, decision })));
-  document.getElementById("decision-rows").innerHTML = decisions.map(({ log, decision }) => `<tr><td><time datetime="${escapeHtml(log.date)}">${escapeHtml(formatDate(log.date, { month: "short", day: "numeric", year: "numeric" }))}</time></td><td><strong>${escapeHtml(decision.decision)}</strong></td><td>${escapeHtml(decision.alternatives.join(" / "))}</td><td>${escapeHtml(decision.rationale)}</td><td><a href="#log-${log.id}" data-log-link="${log.id}">Log #${String(log.id).padStart(2, "0")} ↗</a></td></tr>`).join("") || `<tr><td colspan="5">No decisions recorded yet.</td></tr>`;
+  document.getElementById("decision-rows").innerHTML = decisions.map(({ log, decision }) => `<tr><td><time datetime="${escapeHtml(log.date)}">${usesWeekDate(log) ? "Week of " : ""}${escapeHtml(formatDate(log.date, { month: "short", day: "numeric", year: "numeric" }))}</time></td><td><strong>${escapeHtml(decision.decision)}</strong></td><td>${escapeHtml(decision.alternatives.join(" / "))}</td><td>${escapeHtml(decision.rationale)}</td><td><a href="#log-${log.id}" data-log-link="${log.id}">Log #${String(log.id).padStart(2, "0")} ↗</a></td></tr>`).join("") || `<tr><td colspan="5">No decisions recorded yet.</td></tr>`;
 }
 
 function renderMilestones() {
@@ -1458,7 +2091,7 @@ function wireEvents() {
     const logLink = event.target.closest("[data-log-link]");
     if (logLink) { clearFilters(); const target = document.getElementById(`log-${logLink.dataset.logLink}`); if (target) { event.preventDefault(); window.location.hash = `log-${logLink.dataset.logLink}`; target.scrollIntoView(); } return; }
     const imageButton = event.target.closest("[data-image-src]");
-    if (imageButton) { const dialog = document.getElementById("image-dialog"); const image = document.getElementById("dialog-image"); image.src = imageButton.dataset.imageSrc; image.alt = imageButton.dataset.imageAlt; document.getElementById("dialog-caption").textContent = imageButton.dataset.imageCaption; dialog.showModal(); }
+    if (imageButton) { const dialog = document.getElementById("image-dialog"); const image = document.getElementById("dialog-image"); image.src = imageButton.dataset.imageSrc; image.alt = imageButton.dataset.imageAlt; document.getElementById("dialog-caption").textContent = imageButton.dataset.imageCaption; document.getElementById("dialog-source").href = image.src; dialog.showModal(); }
   });
   document.getElementById("dialog-close").addEventListener("click", () => document.getElementById("image-dialog").close());
   document.getElementById("image-dialog").addEventListener("click", event => { if (event.target.id === "image-dialog") event.target.close(); });

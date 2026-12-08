@@ -1,0 +1,702 @@
+{
+  "checks": {
+    "Camera flex routing envelope geometric centerline mm": 70.62,
+    "Display flex routing envelope geometric centerline mm": 7.66,
+    "optical_eye_relief_mm": 15.0,
+    "camera_flex_overall_supplier_mm": 138.5,
+    "optical_flex_actual_length_unverified": true,
+    "solid_count": 49,
+    "head_manufactured_polymer_and_clear_g": 54.544,
+    "manufactured_head_intersections_mm3": [],
+    "R03_Glasses.step_step_roundtrip_solids": 44,
+    "R03_Off_Head_Enclosure.step_step_roundtrip_solids": 5
+  },
+  "parts": [
+    {
+      "code": "M01",
+      "name": "Front eyewire and bridge",
+      "material": "frame",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        146.2,
+        9.9,
+        42.336
+      ],
+      "volume_mm3": 7697.499
+    },
+    {
+      "code": "M02",
+      "name": "Left plano blank",
+      "material": "glass",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        51.288,
+        1.41,
+        38.139
+      ],
+      "volume_mm3": 2335.416
+    },
+    {
+      "code": "M03",
+      "name": "Left plano retaining ring",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        52.087,
+        1.48,
+        38.733
+      ],
+      "volume_mm3": 308.387
+    },
+    {
+      "code": "V01",
+      "name": "Right ScreenModule waveguide substrate envelope",
+      "material": "waveguide",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        51.704,
+        1.45,
+        37.167
+      ],
+      "volume_mm3": 2362.085
+    },
+    {
+      "code": "V02",
+      "name": "ScreenModule optical engine envelope",
+      "material": "package",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        9.5,
+        22.92,
+        14.8
+      ],
+      "volume_mm3": 3183.99
+    },
+    {
+      "code": "M04",
+      "name": "Right optical engine carrier with vertical slots",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        15.95,
+        22.48,
+        18.1
+      ],
+      "volume_mm3": 1860.152
+    },
+    {
+      "code": "M05",
+      "name": "Waveguide compliant perimeter shim",
+      "material": "rubber",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        52.984,
+        0.52,
+        38.505
+      ],
+      "volume_mm3": 71.156
+    },
+    {
+      "code": "M06",
+      "name": "Waveguide rear retainer",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        53.19,
+        0.82,
+        43.0
+      ],
+      "volume_mm3": 148.801
+    },
+    {
+      "code": "M071",
+      "name": "Left nose contact pad",
+      "material": "rubber",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        4.6,
+        4.0,
+        10.5
+      ],
+      "volume_mm3": 178.77
+    },
+    {
+      "code": "M072",
+      "name": "Right nose contact pad",
+      "material": "rubber",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        4.6,
+        4.0,
+        10.5
+      ],
+      "volume_mm3": 168.617
+    },
+    {
+      "code": "V03",
+      "name": "Leopard autofocus camera head envelope",
+      "material": "package",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        8.5,
+        5.0,
+        8.5
+      ],
+      "volume_mm3": 312.015
+    },
+    {
+      "code": "V04",
+      "name": "Camera optical front",
+      "material": "camera",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        5.98,
+        1.48,
+        5.98
+      ],
+      "volume_mm3": 41.568
+    },
+    {
+      "code": "M08",
+      "name": "Leopard removable rear carrier",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        14.0,
+        2.3,
+        11.0
+      ],
+      "volume_mm3": 284.806
+    },
+    {
+      "code": "E01",
+      "name": "Mic PCB with acoustic NPTH",
+      "material": "pcb",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        10.0,
+        7.5,
+        1.0
+      ],
+      "volume_mm3": 74.717
+    },
+    {
+      "code": "V05",
+      "name": "PUI microphone package",
+      "material": "package",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        3.0,
+        4.0,
+        1.1
+      ],
+      "volume_mm3": 13.2
+    },
+    {
+      "code": "M09",
+      "name": "Mic cartridge with downward acoustic inlet",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        13.25,
+        10.35,
+        5.15
+      ],
+      "volume_mm3": 367.033
+    },
+    {
+      "code": "M10",
+      "name": "Mic port silicone gasket",
+      "material": "rubber",
+      "manufactured": true,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        2.55,
+        2.55,
+        0.9
+      ],
+      "volume_mm3": 3.492
+    },
+    {
+      "code": "M11",
+      "name": "Mic cartridge inner cap",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        10.25,
+        7.75,
+        0.95
+      ],
+      "volume_mm3": 72.097
+    },
+    {
+      "code": "M12",
+      "name": "Left hollow temple shell",
+      "material": "frame",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        15.213,
+        139.8,
+        34.087
+      ],
+      "volume_mm3": 14652.473
+    },
+    {
+      "code": "M13",
+      "name": "Left inside temple service cover",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        4.681,
+        87.8,
+        21.0
+      ],
+      "volume_mm3": 4862.287
+    },
+    {
+      "code": "H12-4.6",
+      "name": "Left M2 cover screw head at 4.6",
+      "material": "metal",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        1.55,
+        4.0,
+        4.0
+      ],
+      "volume_mm3": 19.478
+    },
+    {
+      "code": "H12--76.1",
+      "name": "Left M2 cover screw head at -76.1",
+      "material": "metal",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        1.55,
+        4.0,
+        4.0
+      ],
+      "volume_mm3": 19.478
+    },
+    {
+      "code": "M14",
+      "name": "Right hollow temple shell",
+      "material": "frame",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        14.072,
+        139.8,
+        32.0
+      ],
+      "volume_mm3": 7722.158
+    },
+    {
+      "code": "M15",
+      "name": "Right inside temple service cover",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        3.043,
+        70.5,
+        16.1
+      ],
+      "volume_mm3": 2366.072
+    },
+    {
+      "code": "H14--12",
+      "name": "Right M2 cover screw head at -12",
+      "material": "metal",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        1.55,
+        4.0,
+        4.0
+      ],
+      "volume_mm3": 19.478
+    },
+    {
+      "code": "H14--75.25",
+      "name": "Right M2 cover screw head at -75.25",
+      "material": "metal",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        1.55,
+        4.0,
+        4.0
+      ],
+      "volume_mm3": 19.478
+    },
+    {
+      "code": "M161",
+      "name": "Ask captive plunger",
+      "material": "accent",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        6.1,
+        6.1,
+        4.42
+      ],
+      "volume_mm3": 91.162
+    },
+    {
+      "code": "M162",
+      "name": "Record captive plunger",
+      "material": "frame",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        6.1,
+        6.1,
+        4.32
+      ],
+      "volume_mm3": 87.364
+    },
+    {
+      "code": "M17",
+      "name": "Record anti-bump guard",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        7.3,
+        7.3,
+        1.7
+      ],
+      "volume_mm3": 30.025
+    },
+    {
+      "code": "E02",
+      "name": "Dual switch control PCB",
+      "material": "pcb",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        7.0,
+        34.0,
+        1.0
+      ],
+      "volume_mm3": 238.0
+    },
+    {
+      "code": "V061",
+      "name": "Switch 1",
+      "material": "package",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        2.8,
+        4.6,
+        1.9
+      ],
+      "volume_mm3": 24.472
+    },
+    {
+      "code": "V062",
+      "name": "Switch 2",
+      "material": "package",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        2.8,
+        4.6,
+        1.9
+      ],
+      "volume_mm3": 24.472
+    },
+    {
+      "code": "V07",
+      "name": "Pico-Clasp mated package",
+      "material": "package",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        6.0,
+        7.8,
+        4.75
+      ],
+      "volume_mm3": 222.3
+    },
+    {
+      "code": "V08",
+      "name": "Forward-facing recording indicator",
+      "material": "red",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        3.2,
+        1.7,
+        1.0
+      ],
+      "volume_mm3": 5.44
+    },
+    {
+      "code": "M19",
+      "name": "Recording indicator light pipe",
+      "material": "red",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        1.82,
+        2.38,
+        5.4
+      ],
+      "volume_mm3": 21.623
+    },
+    {
+      "code": "V09",
+      "name": "Leopard USB bridge PCB envelope",
+      "material": "pcb",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        1.0,
+        35.0,
+        18.0
+      ],
+      "volume_mm3": 630.0
+    },
+    {
+      "code": "V10",
+      "name": "ScreenModule HDMI PCB envelope",
+      "material": "pcb",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        1.0,
+        40.5,
+        12.5
+      ],
+      "volume_mm3": 506.25
+    },
+    {
+      "code": "V11",
+      "name": "Right-angle display HDMI plug envelope",
+      "material": "package",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        6.2,
+        10.0,
+        7.3
+      ],
+      "volume_mm3": 452.6
+    },
+    {
+      "code": "W01",
+      "name": "Camera flex routing envelope",
+      "material": "flex",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        4.812,
+        71.106,
+        11.6
+      ],
+      "volume_mm3": 115.861
+    },
+    {
+      "code": "W02",
+      "name": "Display flex routing envelope",
+      "material": "flex",
+      "manufactured": false,
+      "visible": false,
+      "group": "head",
+      "size_xyz_mm": [
+        8.152,
+        11.915,
+        2.493
+      ],
+      "volume_mm3": 16.015
+    },
+    {
+      "code": "M18L",
+      "name": "Left taper strain relief boot",
+      "material": "rubber",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        9.1,
+        7.0,
+        10.2
+      ],
+      "volume_mm3": 417.719
+    },
+    {
+      "code": "W03L",
+      "name": "Left external tether envelope",
+      "material": "rubber",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        23.468,
+        43.055,
+        37.332
+      ],
+      "volume_mm3": 633.522
+    },
+    {
+      "code": "M18R",
+      "name": "Right taper strain relief boot",
+      "material": "rubber",
+      "manufactured": true,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        9.1,
+        7.0,
+        10.2
+      ],
+      "volume_mm3": 417.719
+    },
+    {
+      "code": "W03R",
+      "name": "Right external tether envelope",
+      "material": "rubber",
+      "manufactured": false,
+      "visible": true,
+      "group": "head",
+      "size_xyz_mm": [
+        23.468,
+        43.055,
+        37.332
+      ],
+      "volume_mm3": 633.523
+    },
+    {
+      "code": "P01",
+      "name": "Off-head Pi base with port windows",
+      "material": "frame",
+      "manufactured": true,
+      "visible": true,
+      "group": "pod",
+      "size_xyz_mm": [
+        101.0,
+        69.0,
+        29.0
+      ],
+      "volume_mm3": 40329.14
+    },
+    {
+      "code": "P02",
+      "name": "Off-head Pi ventilated lid",
+      "material": "cover",
+      "manufactured": true,
+      "visible": true,
+      "group": "pod",
+      "size_xyz_mm": [
+        101.0,
+        69.0,
+        2.88
+      ],
+      "volume_mm3": 18389.43
+    },
+    {
+      "code": "P03",
+      "name": "Off-head Pi 5 board envelope",
+      "material": "pcb",
+      "manufactured": false,
+      "visible": false,
+      "group": "pod",
+      "size_xyz_mm": [
+        85.0,
+        56.0,
+        1.6
+      ],
+      "volume_mm3": 7616.0
+    },
+    {
+      "code": "P04",
+      "name": "Off-head Pi GPIO carrier envelope",
+      "material": "pcb",
+      "manufactured": false,
+      "visible": false,
+      "group": "pod",
+      "size_xyz_mm": [
+        55.0,
+        26.5,
+        1.6
+      ],
+      "volume_mm3": 2332.0
+    },
+    {
+      "code": "P05",
+      "name": "Off-head clothing clip concept",
+      "material": "accent",
+      "manufactured": true,
+      "visible": false,
+      "group": "pod",
+      "size_xyz_mm": [
+        26.0,
+        46.0,
+        4.9
+      ],
+      "volume_mm3": 3049.231
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "installed_pose_volumetric_overlap_mm3": {
+    "Front_eyewire_and_bridge / PUI_microphone_package": 0,
+    "Right_optical_engine_carrier_with_vertical_slots / ScreenModule_optical_engine_envelope": 0,
+    "Left_hollow_temple_shell / Recording_indicator_light_pipe": 0,
+    "Left_inside_temple_service_cover / Recording_indicator_light_pipe": 0,
+    "Left_hollow_temple_shell / Forward-facing_recording_indicator": 0,
+    "Ask_captive_plunger / Camera_flex_routing_envelope": 0,
+    "Record_captive_plunger / Camera_flex_routing_envelope": 0
+  }
+}

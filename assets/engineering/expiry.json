@@ -1,0 +1,14 @@
+[
+  "normal ACK clears only queue",
+  "lost ACK leaves queue and archived copy",
+  "retry after reopen leaves one indexed copy",
+  "all forms present one second before expiry",
+  "read guard blocks expired hits before cleanup",
+  "expired offline segment refused on reconnect",
+  "expired old cleared after interrupted sweep and reopen",
+  "expired lost cleared after interrupted sweep and reopen",
+  "expired offline cleared after interrupted sweep and reopen",
+  "expired late cleared after interrupted sweep and reopen",
+  "repeat cleanup retains younger control",
+  "younger control expires at its own deadline"
+]
